@@ -1,0 +1,976 @@
+{
+  "section_6_1_source_swap": {
+    "status": "deferred",
+    "reason": "ISAF data is gated behind formal Data Request approval per v1.1 redline Change 1. GSAF-only results stand as primary. On ISAF access, re-run pipeline and append concordance table here.",
+    "sources_available": [
+      "gsaf"
+    ]
+  },
+  "section_6_2_within_stratum_correlation": {
+    "unconditional": {
+      "alabama": {
+        "r": 0.013705981459519177,
+        "p": 0.7019551642557286,
+        "n": 782
+      },
+      "california": {
+        "r": -0.0054668606305495245,
+        "p": 0.8988627247811716,
+        "n": 543
+      },
+      "florida": {
+        "r": 0.08097059229566396,
+        "p": 0.023550761581856122,
+        "n": 782
+      },
+      "georgia": {
+        "r": 0.07789397196175427,
+        "p": 0.029400590282855018,
+        "n": 782
+      },
+      "louisiana": {
+        "r": 0.01832074195710609,
+        "p": 0.6089663782012071,
+        "n": 782
+      },
+      "massachusetts": {
+        "r": 0.02900112456996834,
+        "p": 0.4621792136044804,
+        "n": 645
+      },
+      "new_jersey": {
+        "r": 0.0500584846289159,
+        "p": 0.16196711311869771,
+        "n": 782
+      },
+      "new_york": {
+        "r": 0.1465990767662281,
+        "p": 3.867929823992799e-05,
+        "n": 782
+      },
+      "north_carolina": {
+        "r": 0.2059654403209406,
+        "p": 6.1401989200300425e-09,
+        "n": 782
+      },
+      "oregon": {
+        "r": -0.06576560972476832,
+        "p": 0.0660424880950775,
+        "n": 782
+      },
+      "south_carolina": {
+        "r": 0.18426737578066327,
+        "p": 2.1124891623524273e-07,
+        "n": 782
+      },
+      "texas": {
+        "r": -0.012457431235271333,
+        "p": 0.7279760275829192,
+        "n": 782
+      }
+    },
+    "within_stratum": {
+      "alabama": [
+        {
+          "bin_low_f": 35.0,
+          "n": 15,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 40.0,
+          "n": 51,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 45.0,
+          "n": 63,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 50.0,
+          "n": 87,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 55.0,
+          "n": 81,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 60.0,
+          "n": 87,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 65.0,
+          "n": 80,
+          "r": 0.07722089364711959,
+          "p": 0.49597782166000504
+        },
+        {
+          "bin_low_f": 70.0,
+          "n": 83,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 75.0,
+          "n": 167,
+          "r": -0.08032504871203676,
+          "p": 0.3021188376429979
+        },
+        {
+          "bin_low_f": 80.0,
+          "n": 62,
+          "r": NaN,
+          "p": NaN
+        }
+      ],
+      "alabama_summary": {
+        "uncond_r": 0.013705981459519177,
+        "mean_within_r_weighted": NaN,
+        "delta_uncond_minus_within": NaN,
+        "n_bins_with_data": 10
+      },
+      "california": [
+        {
+          "bin_low_f": 35.0,
+          "n": 39,
+          "r": 0.0769063519761254,
+          "p": 0.6416850414340416
+        },
+        {
+          "bin_low_f": 40.0,
+          "n": 75,
+          "r": -0.055389377196410745,
+          "p": 0.6369325585349347
+        },
+        {
+          "bin_low_f": 45.0,
+          "n": 100,
+          "r": -0.0220906225500935,
+          "p": 0.8273079593548611
+        },
+        {
+          "bin_low_f": 50.0,
+          "n": 63,
+          "r": 0.0342577829261544,
+          "p": 0.7898188107380764
+        },
+        {
+          "bin_low_f": 55.0,
+          "n": 61,
+          "r": -0.15746479727912166,
+          "p": 0.2255220606712865
+        },
+        {
+          "bin_low_f": 60.0,
+          "n": 51,
+          "r": -0.06482071135241875,
+          "p": 0.6513322989605456
+        },
+        {
+          "bin_low_f": 65.0,
+          "n": 58,
+          "r": -0.0444283528301519,
+          "p": 0.7405279809572134
+        },
+        {
+          "bin_low_f": 70.0,
+          "n": 70,
+          "r": -0.08368626719822903,
+          "p": 0.4909666491895483
+        },
+        {
+          "bin_low_f": 75.0,
+          "n": 17,
+          "r": 0.08529194907517448,
+          "p": 0.744821648551576
+        }
+      ],
+      "california_summary": {
+        "uncond_r": -0.0054668606305495245,
+        "mean_within_r_weighted": -0.0395164914608056,
+        "delta_uncond_minus_within": 0.03404963083025608,
+        "n_bins_with_data": 9
+      },
+      "florida": [
+        {
+          "bin_low_f": 50.0,
+          "n": 23,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 55.0,
+          "n": 65,
+          "r": 0.001028953117663873,
+          "p": 0.9935095033445093
+        },
+        {
+          "bin_low_f": 60.0,
+          "n": 105,
+          "r": -0.022346633486264356,
+          "p": 0.8209898417796164
+        },
+        {
+          "bin_low_f": 65.0,
+          "n": 128,
+          "r": 0.15080518111253116,
+          "p": 0.08928892505852781
+        },
+        {
+          "bin_low_f": 70.0,
+          "n": 113,
+          "r": 0.004393173392655726,
+          "p": 0.9631659462240548
+        },
+        {
+          "bin_low_f": 75.0,
+          "n": 163,
+          "r": -0.15610185789794379,
+          "p": 0.04660713022941617
+        },
+        {
+          "bin_low_f": 80.0,
+          "n": 178,
+          "r": 0.03306256581086889,
+          "p": 0.6612980447914412
+        }
+      ],
+      "florida_summary": {
+        "uncond_r": 0.08097059229566396,
+        "mean_within_r_weighted": NaN,
+        "delta_uncond_minus_within": NaN,
+        "n_bins_with_data": 7
+      },
+      "georgia": [
+        {
+          "bin_low_f": 35.0,
+          "n": 16,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 40.0,
+          "n": 46,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 45.0,
+          "n": 64,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 50.0,
+          "n": 102,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 55.0,
+          "n": 79,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 60.0,
+          "n": 78,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 65.0,
+          "n": 87,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 70.0,
+          "n": 89,
+          "r": 0.019841648765758016,
+          "p": 0.8535759457106116
+        },
+        {
+          "bin_low_f": 75.0,
+          "n": 169,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 80.0,
+          "n": 49,
+          "r": 0.14317971757358086,
+          "p": 0.3263692832243682
+        }
+      ],
+      "georgia_summary": {
+        "uncond_r": 0.07789397196175427,
+        "mean_within_r_weighted": NaN,
+        "delta_uncond_minus_within": NaN,
+        "n_bins_with_data": 10
+      },
+      "louisiana": [
+        {
+          "bin_low_f": 40.0,
+          "n": 28,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 45.0,
+          "n": 52,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 50.0,
+          "n": 73,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 55.0,
+          "n": 81,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 60.0,
+          "n": 82,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 65.0,
+          "n": 89,
+          "r": 0.03521937578576729,
+          "p": 0.7431660215467001
+        },
+        {
+          "bin_low_f": 70.0,
+          "n": 82,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 75.0,
+          "n": 110,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 80.0,
+          "n": 154,
+          "r": -0.022487731498944372,
+          "p": 0.7819131207368487
+        },
+        {
+          "bin_low_f": 85.0,
+          "n": 20,
+          "r": NaN,
+          "p": NaN
+        }
+      ],
+      "louisiana_summary": {
+        "uncond_r": 0.01832074195710609,
+        "mean_within_r_weighted": NaN,
+        "delta_uncond_minus_within": NaN,
+        "n_bins_with_data": 10
+      },
+      "massachusetts": [
+        {
+          "bin_low_f": 25.0,
+          "n": 23,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 30.0,
+          "n": 46,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 35.0,
+          "n": 86,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 40.0,
+          "n": 80,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 45.0,
+          "n": 67,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 50.0,
+          "n": 47,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 55.0,
+          "n": 60,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 60.0,
+          "n": 66,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 65.0,
+          "n": 64,
+          "r": -0.07975834716671353,
+          "p": 0.5309934127928353
+        },
+        {
+          "bin_low_f": 70.0,
+          "n": 79,
+          "r": -0.04296310652689999,
+          "p": 0.7069529587855418
+        },
+        {
+          "bin_low_f": 75.0,
+          "n": 19,
+          "r": NaN,
+          "p": NaN
+        }
+      ],
+      "massachusetts_summary": {
+        "uncond_r": 0.02900112456996834,
+        "mean_within_r_weighted": NaN,
+        "delta_uncond_minus_within": NaN,
+        "n_bins_with_data": 11
+      },
+      "new_jersey": [
+        {
+          "bin_low_f": 25.0,
+          "n": 17,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 30.0,
+          "n": 39,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 35.0,
+          "n": 65,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 40.0,
+          "n": 109,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 45.0,
+          "n": 75,
+          "r": -0.034622141825972175,
+          "p": 0.7680787342694468
+        },
+        {
+          "bin_low_f": 50.0,
+          "n": 61,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 55.0,
+          "n": 71,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 60.0,
+          "n": 56,
+          "r": 0.13820769236693706,
+          "p": 0.3097199097434754
+        },
+        {
+          "bin_low_f": 65.0,
+          "n": 76,
+          "r": 0.11176005424413485,
+          "p": 0.33646684658291864
+        },
+        {
+          "bin_low_f": 70.0,
+          "n": 95,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 75.0,
+          "n": 97,
+          "r": -0.12040347114974687,
+          "p": 0.2400974794374627
+        },
+        {
+          "bin_low_f": 80.0,
+          "n": 13,
+          "r": 0.009474350528945815,
+          "p": 0.9754941081010726
+        }
+      ],
+      "new_jersey_summary": {
+        "uncond_r": 0.0500584846289159,
+        "mean_within_r_weighted": NaN,
+        "delta_uncond_minus_within": NaN,
+        "n_bins_with_data": 12
+      },
+      "new_york": [
+        {
+          "bin_low_f": 15.0,
+          "n": 19,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 20.0,
+          "n": 38,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 25.0,
+          "n": 54,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 30.0,
+          "n": 90,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 35.0,
+          "n": 72,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 40.0,
+          "n": 55,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 45.0,
+          "n": 53,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 50.0,
+          "n": 61,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 55.0,
+          "n": 56,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 60.0,
+          "n": 69,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 65.0,
+          "n": 105,
+          "r": 0.22722718985838142,
+          "p": 0.01974838137960807
+        },
+        {
+          "bin_low_f": 70.0,
+          "n": 83,
+          "r": 0.1032643430030546,
+          "p": 0.35288802173021744
+        },
+        {
+          "bin_low_f": 75.0,
+          "n": 15,
+          "r": 0.10519028626460857,
+          "p": 0.7090782427649317
+        }
+      ],
+      "new_york_summary": {
+        "uncond_r": 0.1465990767662281,
+        "mean_within_r_weighted": NaN,
+        "delta_uncond_minus_within": NaN,
+        "n_bins_with_data": 13
+      },
+      "north_carolina": [
+        {
+          "bin_low_f": 30.0,
+          "n": 18,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 35.0,
+          "n": 37,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 40.0,
+          "n": 69,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 45.0,
+          "n": 95,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 50.0,
+          "n": 77,
+          "r": -0.04281849624437979,
+          "p": 0.7115651624997534
+        },
+        {
+          "bin_low_f": 55.0,
+          "n": 70,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 60.0,
+          "n": 84,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 65.0,
+          "n": 79,
+          "r": 0.12047922083620954,
+          "p": 0.2902229812620941
+        },
+        {
+          "bin_low_f": 70.0,
+          "n": 108,
+          "r": 0.11728453365905508,
+          "p": 0.22672013590896598
+        },
+        {
+          "bin_low_f": 75.0,
+          "n": 130,
+          "r": 0.028165081741129513,
+          "p": 0.7504144604194858
+        },
+        {
+          "bin_low_f": 80.0,
+          "n": 11,
+          "r": 0.31664561590188056,
+          "p": 0.3427639339795036
+        }
+      ],
+      "north_carolina_summary": {
+        "uncond_r": 0.2059654403209406,
+        "mean_within_r_weighted": NaN,
+        "delta_uncond_minus_within": NaN,
+        "n_bins_with_data": 11
+      },
+      "oregon": [
+        {
+          "bin_low_f": 20.0,
+          "n": 11,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 25.0,
+          "n": 45,
+          "r": 0.05553020439677946,
+          "p": 0.7171239239362863
+        },
+        {
+          "bin_low_f": 30.0,
+          "n": 126,
+          "r": -0.10179365749381313,
+          "p": 0.2567139283302332
+        },
+        {
+          "bin_low_f": 35.0,
+          "n": 148,
+          "r": -0.05101338276593986,
+          "p": 0.538063744796257
+        },
+        {
+          "bin_low_f": 40.0,
+          "n": 84,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 45.0,
+          "n": 68,
+          "r": -0.10352630052336959,
+          "p": 0.40083381459478307
+        },
+        {
+          "bin_low_f": 50.0,
+          "n": 79,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 55.0,
+          "n": 65,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 60.0,
+          "n": 79,
+          "r": -0.05450493343501789,
+          "p": 0.633302606409685
+        },
+        {
+          "bin_low_f": 65.0,
+          "n": 57,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 70.0,
+          "n": 17,
+          "r": NaN,
+          "p": NaN
+        }
+      ],
+      "oregon_summary": {
+        "uncond_r": -0.06576560972476832,
+        "mean_within_r_weighted": NaN,
+        "delta_uncond_minus_within": NaN,
+        "n_bins_with_data": 11
+      },
+      "south_carolina": [
+        {
+          "bin_low_f": 35.0,
+          "n": 19,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 40.0,
+          "n": 54,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 45.0,
+          "n": 67,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 50.0,
+          "n": 101,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 55.0,
+          "n": 75,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 60.0,
+          "n": 83,
+          "r": -0.05271955096754912,
+          "p": 0.635968256352428
+        },
+        {
+          "bin_low_f": 65.0,
+          "n": 75,
+          "r": -0.07819047721491454,
+          "p": 0.5049011739940897
+        },
+        {
+          "bin_low_f": 70.0,
+          "n": 89,
+          "r": 0.16250761636337427,
+          "p": 0.12812071178574413
+        },
+        {
+          "bin_low_f": 75.0,
+          "n": 152,
+          "r": 0.01552146458668087,
+          "p": 0.8494711726202044
+        },
+        {
+          "bin_low_f": 80.0,
+          "n": 61,
+          "r": 0.053589414791310484,
+          "p": 0.681671819005813
+        }
+      ],
+      "south_carolina_summary": {
+        "uncond_r": 0.18426737578066327,
+        "mean_within_r_weighted": NaN,
+        "delta_uncond_minus_within": NaN,
+        "n_bins_with_data": 10
+      },
+      "texas": [
+        {
+          "bin_low_f": 40.0,
+          "n": 23,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 45.0,
+          "n": 55,
+          "r": -0.23244353034533377,
+          "p": 0.08768640397038198
+        },
+        {
+          "bin_low_f": 50.0,
+          "n": 73,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 55.0,
+          "n": 79,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 60.0,
+          "n": 87,
+          "r": NaN,
+          "p": NaN
+        },
+        {
+          "bin_low_f": 65.0,
+          "n": 83,
+          "r": -0.07569338248612753,
+          "p": 0.4964297683538616
+        },
+        {
+          "bin_low_f": 70.0,
+          "n": 88,
+          "r": -0.05468160808848871,
+          "p": 0.6128542802758329
+        },
+        {
+          "bin_low_f": 75.0,
+          "n": 96,
+          "r": -0.091913687777107,
+          "p": 0.3731132918125963
+        },
+        {
+          "bin_low_f": 80.0,
+          "n": 136,
+          "r": -0.03836182014894213,
+          "p": 0.6574722642928094
+        },
+        {
+          "bin_low_f": 85.0,
+          "n": 50,
+          "r": -0.29410163846381826,
+          "p": 0.03816227982941399
+        }
+      ],
+      "texas_summary": {
+        "uncond_r": -0.012457431235271333,
+        "mean_within_r_weighted": NaN,
+        "delta_uncond_minus_within": NaN,
+        "n_bins_with_data": 10
+      }
+    }
+  },
+  "section_6_3_covid_sensitivity": {
+    "au_new_south_wales": {
+      "n_seasons_incl_2020": 6,
+      "mean_delta_weeks_incl_2020": 3.3333333333333335,
+      "frac_positive_incl_2020": 0.5
+    },
+    "au_queensland": {
+      "n_seasons_incl_2020": 4,
+      "mean_delta_weeks_incl_2020": 2.5,
+      "frac_positive_incl_2020": 0.75,
+      "delta_2020_only": 3.0
+    },
+    "au_south_australia": {
+      "n_seasons_incl_2020": 1,
+      "mean_delta_weeks_incl_2020": -10.0,
+      "frac_positive_incl_2020": 0.0
+    },
+    "au_western_australia": {
+      "n_seasons_incl_2020": 3,
+      "mean_delta_weeks_incl_2020": 4.333333333333333,
+      "frac_positive_incl_2020": 0.6666666666666666
+    },
+    "california": {
+      "n_seasons_incl_2020": 4,
+      "mean_delta_weeks_incl_2020": -3.5,
+      "frac_positive_incl_2020": 0.25,
+      "delta_2020_only": -10.0
+    },
+    "florida": {
+      "n_seasons_incl_2020": 8,
+      "mean_delta_weeks_incl_2020": 5.75,
+      "frac_positive_incl_2020": 0.875,
+      "delta_2020_only": 2.0
+    },
+    "new_york": {
+      "n_seasons_incl_2020": 1,
+      "mean_delta_weeks_incl_2020": 0.0,
+      "frac_positive_incl_2020": 0.0
+    },
+    "north_carolina": {
+      "n_seasons_incl_2020": 2,
+      "mean_delta_weeks_incl_2020": 4.5,
+      "frac_positive_incl_2020": 1.0,
+      "delta_2020_only": 1.0
+    },
+    "nz": {
+      "n_seasons_incl_2020": 3,
+      "mean_delta_weeks_incl_2020": -6.666666666666667,
+      "frac_positive_incl_2020": 0.0
+    },
+    "south_carolina": {
+      "n_seasons_incl_2020": 4,
+      "mean_delta_weeks_incl_2020": 1.0,
+      "frac_positive_incl_2020": 0.5
+    },
+    "texas": {
+      "n_seasons_incl_2020": 1,
+      "mean_delta_weeks_incl_2020": 2.0,
+      "frac_positive_incl_2020": 1.0
+    }
+  }
+}

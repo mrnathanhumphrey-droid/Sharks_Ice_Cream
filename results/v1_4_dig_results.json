@@ -1,0 +1,591 @@
+{
+  "schema_version": "v1.4.0",
+  "ran_at": "2026-05-23T15:57:04.933176",
+  "A1_shark_monthly": {
+    "n": 14,
+    "mean": 7.732142857142857,
+    "median": 6.495,
+    "std": 6.616779577560521,
+    "ci_lo": 4.33,
+    "ci_hi": 11.134285714285713,
+    "frac_pos": 0.7142857142857143,
+    "frac_neg": 0.0,
+    "disposition": "A1_PASSED",
+    "per_year": [
+      {
+        "year": 2010,
+        "peak_month_probe": 9,
+        "peak_value_probe": 4.0,
+        "peak_month_ref": 7,
+        "peak_value_ref": 453.0,
+        "delta_months": 2,
+        "delta_weeks": 8.66
+      },
+      {
+        "year": 2011,
+        "peak_month_probe": 9,
+        "peak_value_probe": 5.0,
+        "peak_month_ref": 6,
+        "peak_value_ref": 200.0,
+        "delta_months": 3,
+        "delta_weeks": 12.99
+      },
+      {
+        "year": 2012,
+        "peak_month_probe": 9,
+        "peak_value_probe": 9.0,
+        "peak_month_ref": 5,
+        "peak_value_ref": 387.0,
+        "delta_months": 4,
+        "delta_weeks": 17.32
+      },
+      {
+        "year": 2013,
+        "peak_month_probe": 9,
+        "peak_value_probe": 8.0,
+        "peak_month_ref": 5,
+        "peak_value_ref": 353.0,
+        "delta_months": 4,
+        "delta_weeks": 17.32
+      },
+      {
+        "year": 2014,
+        "peak_month_probe": 8,
+        "peak_value_probe": 6.0,
+        "peak_month_ref": 7,
+        "peak_value_ref": 442.0,
+        "delta_months": 1,
+        "delta_weeks": 4.33
+      },
+      {
+        "year": 2015,
+        "peak_month_probe": 10,
+        "peak_value_probe": 6.0,
+        "peak_month_ref": 7,
+        "peak_value_ref": 397.0,
+        "delta_months": 3,
+        "delta_weeks": 12.99
+      },
+      {
+        "year": 2016,
+        "peak_month_probe": 9,
+        "peak_value_probe": 9.0,
+        "peak_month_ref": 6,
+        "peak_value_ref": 182.0,
+        "delta_months": 3,
+        "delta_weeks": 12.99
+      },
+      {
+        "year": 2017,
+        "peak_month_probe": 9,
+        "peak_value_probe": 5.0,
+        "peak_month_ref": 6,
+        "peak_value_ref": 354.0,
+        "delta_months": 3,
+        "delta_weeks": 12.99
+      },
+      {
+        "year": 2018,
+        "peak_month_probe": 7,
+        "peak_value_probe": 4.0,
+        "peak_month_ref": 7,
+        "peak_value_ref": 343.0,
+        "delta_months": 0,
+        "delta_weeks": 0.0
+      },
+      {
+        "year": 2019,
+        "peak_month_probe": 8,
+        "peak_value_probe": 8.0,
+        "peak_month_ref": 7,
+        "peak_value_ref": 336.0,
+        "delta_months": 1,
+        "delta_weeks": 4.33
+      },
+      {
+        "year": 2021,
+        "peak_month_probe": 7,
+        "peak_value_probe": 5.0,
+        "peak_month_ref": 7,
+        "peak_value_ref": 458.0,
+        "delta_months": 0,
+        "delta_weeks": 0.0
+      },
+      {
+        "year": 2022,
+        "peak_month_probe": 6,
+        "peak_value_probe": 5.0,
+        "peak_month_ref": 6,
+        "peak_value_ref": 438.0,
+        "delta_months": 0,
+        "delta_weeks": 0.0
+      },
+      {
+        "year": 2023,
+        "peak_month_probe": 7,
+        "peak_value_probe": 4.0,
+        "peak_month_ref": 6,
+        "peak_value_ref": 432.0,
+        "delta_months": 1,
+        "delta_weeks": 4.33
+      },
+      {
+        "year": 2024,
+        "peak_month_probe": 5,
+        "peak_value_probe": 0.0,
+        "peak_month_ref": 5,
+        "peak_value_ref": 383.0,
+        "delta_months": 0,
+        "delta_weeks": 0.0
+      }
+    ]
+  },
+  "A2_flu_monthly": {
+    "n": 14,
+    "mean": -21.340714285714288,
+    "median": -21.65,
+    "std": 6.231934462336486,
+    "ci_lo": -24.433571428571433,
+    "ci_hi": -18.247857142857143,
+    "frac_pos": 0.0,
+    "frac_neg": 1.0,
+    "disposition": "A2_PASSED",
+    "per_year": [
+      {
+        "year": 2010,
+        "peak_month_probe": 12,
+        "peak_value_probe": 12.11301,
+        "peak_month_ref": 7,
+        "peak_value_ref": 423.25,
+        "delta_months": -7,
+        "delta_weeks": -30.310000000000002
+      },
+      {
+        "year": 2011,
+        "peak_month_probe": 2,
+        "peak_value_probe": 17.65007,
+        "peak_month_ref": 6,
+        "peak_value_ref": 253.83333333333331,
+        "delta_months": -4,
+        "delta_weeks": -17.32
+      },
+      {
+        "year": 2012,
+        "peak_month_probe": 12,
+        "peak_value_probe": 16.634349999999998,
+        "peak_month_ref": 5,
+        "peak_value_ref": 356.66666666666663,
+        "delta_months": -5,
+        "delta_weeks": -21.65
+      },
+      {
+        "year": 2013,
+        "peak_month_probe": 1,
+        "peak_value_probe": 21.49294,
+        "peak_month_ref": 5,
+        "peak_value_ref": 350.5,
+        "delta_months": -4,
+        "delta_weeks": -17.32
+      },
+      {
+        "year": 2014,
+        "peak_month_probe": 1,
+        "peak_value_probe": 17.724420000000002,
+        "peak_month_ref": 7,
+        "peak_value_ref": 409.0833333333333,
+        "delta_months": -6,
+        "delta_weeks": -25.98
+      },
+      {
+        "year": 2015,
+        "peak_month_probe": 1,
+        "peak_value_probe": 20.29568,
+        "peak_month_ref": 7,
+        "peak_value_ref": 395.08333333333337,
+        "delta_months": -6,
+        "delta_weeks": -25.98
+      },
+      {
+        "year": 2016,
+        "peak_month_probe": 3,
+        "peak_value_probe": 15.15606,
+        "peak_month_ref": 6,
+        "peak_value_ref": 246.41666666666666,
+        "delta_months": -3,
+        "delta_weeks": -12.99
+      },
+      {
+        "year": 2017,
+        "peak_month_probe": 2,
+        "peak_value_probe": 18.93492,
+        "peak_month_ref": 6,
+        "peak_value_ref": 379.1666666666667,
+        "delta_months": -4,
+        "delta_weeks": -17.32
+      },
+      {
+        "year": 2018,
+        "peak_month_probe": 2,
+        "peak_value_probe": 26.3145,
+        "peak_month_ref": 5,
+        "peak_value_ref": 333.91666666666663,
+        "delta_months": -3,
+        "delta_weeks": -12.99
+      },
+      {
+        "year": 2019,
+        "peak_month_probe": 2,
+        "peak_value_probe": 19.33553,
+        "peak_month_ref": 7,
+        "peak_value_ref": 308.83333333333337,
+        "delta_months": -5,
+        "delta_weeks": -21.65
+      },
+      {
+        "year": 2021,
+        "peak_month_probe": 12,
+        "peak_value_probe": 17.33519,
+        "peak_month_ref": 7,
+        "peak_value_ref": 451.5,
+        "delta_months": -7,
+        "delta_weeks": -30.310000000000002
+      },
+      {
+        "year": 2022,
+        "peak_month_probe": 12,
+        "peak_value_probe": 31.72759,
+        "peak_month_ref": 6,
+        "peak_value_ref": 441.75,
+        "delta_months": -6,
+        "delta_weeks": -25.98
+      },
+      {
+        "year": 2023,
+        "peak_month_probe": 12,
+        "peak_value_probe": 22.59585,
+        "peak_month_ref": 6,
+        "peak_value_ref": 424.33333333333337,
+        "delta_months": -6,
+        "delta_weeks": -25.98
+      },
+      {
+        "year": 2024,
+        "peak_month_probe": 2,
+        "peak_value_probe": 21.62696,
+        "peak_month_ref": 5,
+        "peak_value_ref": 378.5,
+        "delta_months": -3,
+        "delta_weeks": -12.99
+      }
+    ]
+  },
+  "B1_trends_robustness": {
+    "shark_FL": {
+      "google_dbar": -0.07142857142857142,
+      "wiki_dbar": 0.3333333333333333,
+      "diff_weeks": 0.40476190476190477,
+      "disposition": "ROBUST",
+      "n_google": 14,
+      "n_wiki": 9
+    },
+    "flu": {
+      "google_dbar": -25.2,
+      "wiki_dbar": -22.555555555555557,
+      "diff_weeks": 2.644444444444442,
+      "disposition": "TRENDS_DEPENDENT",
+      "n_google": 15,
+      "n_wiki": 9
+    },
+    "ski": {
+      "google_dbar": -26.266666666666666,
+      "wiki_dbar": -24.0,
+      "diff_weeks": 2.2666666666666657,
+      "disposition": "TRENDS_DEPENDENT",
+      "n_google": 15,
+      "n_wiki": 9
+    }
+  },
+  "C_reference_ablation": {
+    "C1_shark_vs_ski_ref": {
+      "n": 14,
+      "mean": 26.642857142857142,
+      "median": 26.5,
+      "std": 6.811835208011047,
+      "ci_lo": 23.214285714285715,
+      "ci_hi": 30.142857142857142,
+      "frac_pos": 1.0,
+      "frac_neg": 0.0,
+      "disposition": "C1_PASSED"
+    },
+    "C2_flu_vs_ski_ref": {
+      "n": 16,
+      "mean": 1.0,
+      "median": 0.0,
+      "std": 3.483293460696835,
+      "ci_lo": -0.625,
+      "ci_hi": 2.6875,
+      "frac_pos": 0.375,
+      "frac_neg": 0.25,
+      "disposition": "C2_PASSED"
+    },
+    "C3_permutation_null": {
+      "mean": -1.6957142857142857,
+      "ci_lo": -5.428571428571429,
+      "ci_hi": 1.8571428571428572,
+      "n_perm": 1000,
+      "disposition": "C3_PASSED"
+    }
+  },
+  "G_LOOCV": {
+    "shark_FL": {
+      "source": "v1.0 peak_phase.csv qualified subset",
+      "full_disposition": "SUPPORTED",
+      "full_n": 7,
+      "full_dbar": 6.285714285714286,
+      "loocv_stable": true,
+      "flipping_years": [],
+      "per_year": [
+        {
+          "dropped_year": 2012,
+          "remaining_n": 6,
+          "dbar_remaining": 5.5,
+          "disposition_remaining": "SUPPORTED"
+        },
+        {
+          "dropped_year": 2013,
+          "remaining_n": 6,
+          "dbar_remaining": 5.833333333333333,
+          "disposition_remaining": "SUPPORTED"
+        },
+        {
+          "dropped_year": 2014,
+          "remaining_n": 6,
+          "dbar_remaining": 7.0,
+          "disposition_remaining": "SUPPORTED"
+        },
+        {
+          "dropped_year": 2016,
+          "remaining_n": 6,
+          "dbar_remaining": 5.833333333333333,
+          "disposition_remaining": "SUPPORTED"
+        },
+        {
+          "dropped_year": 2017,
+          "remaining_n": 6,
+          "dbar_remaining": 5.5,
+          "disposition_remaining": "SUPPORTED"
+        },
+        {
+          "dropped_year": 2019,
+          "remaining_n": 6,
+          "dbar_remaining": 6.833333333333333,
+          "disposition_remaining": "SUPPORTED"
+        },
+        {
+          "dropped_year": 2022,
+          "remaining_n": 6,
+          "dbar_remaining": 7.5,
+          "disposition_remaining": "SUPPORTED"
+        }
+      ]
+    },
+    "flu_national": {
+      "full_disposition": "ANTI_PHASE_PASSED",
+      "full_n": 15,
+      "full_dbar": -25.2,
+      "loocv_stable": true,
+      "flipping_years": [],
+      "per_year": [
+        {
+          "dropped_year": 2010,
+          "remaining_n": 14,
+          "dbar_remaining": -25.214285714285715,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2011,
+          "remaining_n": 14,
+          "dbar_remaining": -25.5,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2012,
+          "remaining_n": 14,
+          "dbar_remaining": -25.142857142857142,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2013,
+          "remaining_n": 14,
+          "dbar_remaining": -25.142857142857142,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2014,
+          "remaining_n": 14,
+          "dbar_remaining": -25.071428571428573,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2015,
+          "remaining_n": 14,
+          "dbar_remaining": -25.0,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2016,
+          "remaining_n": 14,
+          "dbar_remaining": -25.571428571428573,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2017,
+          "remaining_n": 14,
+          "dbar_remaining": -25.428571428571427,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2018,
+          "remaining_n": 14,
+          "dbar_remaining": -25.357142857142858,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2019,
+          "remaining_n": 14,
+          "dbar_remaining": -25.5,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2021,
+          "remaining_n": 14,
+          "dbar_remaining": -25.142857142857142,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2022,
+          "remaining_n": 14,
+          "dbar_remaining": -25.0,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2023,
+          "remaining_n": 14,
+          "dbar_remaining": -24.714285714285715,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2024,
+          "remaining_n": 14,
+          "dbar_remaining": -25.142857142857142,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2025,
+          "remaining_n": 14,
+          "dbar_remaining": -25.071428571428573,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        }
+      ]
+    },
+    "ski_national": {
+      "full_disposition": "ANTI_PHASE_PASSED",
+      "full_n": 15,
+      "full_dbar": -26.266666666666666,
+      "loocv_stable": true,
+      "flipping_years": [],
+      "per_year": [
+        {
+          "dropped_year": 2010,
+          "remaining_n": 14,
+          "dbar_remaining": -26.285714285714285,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2011,
+          "remaining_n": 14,
+          "dbar_remaining": -26.285714285714285,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2012,
+          "remaining_n": 14,
+          "dbar_remaining": -26.428571428571427,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2013,
+          "remaining_n": 14,
+          "dbar_remaining": -26.357142857142858,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2014,
+          "remaining_n": 14,
+          "dbar_remaining": -26.214285714285715,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2015,
+          "remaining_n": 14,
+          "dbar_remaining": -26.142857142857142,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2016,
+          "remaining_n": 14,
+          "dbar_remaining": -26.214285714285715,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2017,
+          "remaining_n": 14,
+          "dbar_remaining": -26.214285714285715,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2018,
+          "remaining_n": 14,
+          "dbar_remaining": -26.214285714285715,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2019,
+          "remaining_n": 14,
+          "dbar_remaining": -26.214285714285715,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2021,
+          "remaining_n": 14,
+          "dbar_remaining": -26.571428571428573,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2022,
+          "remaining_n": 14,
+          "dbar_remaining": -26.142857142857142,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2023,
+          "remaining_n": 14,
+          "dbar_remaining": -26.214285714285715,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2024,
+          "remaining_n": 14,
+          "dbar_remaining": -26.285714285714285,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        },
+        {
+          "dropped_year": 2025,
+          "remaining_n": 14,
+          "dbar_remaining": -26.214285714285715,
+          "disposition_remaining": "ANTI_PHASE_PASSED"
+        }
+      ]
+    }
+  }
+}

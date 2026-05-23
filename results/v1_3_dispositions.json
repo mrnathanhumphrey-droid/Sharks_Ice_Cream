@@ -1,0 +1,98 @@
+{
+  "schema_version": "v1.3.0",
+  "ran_at": "2026-05-23T14:50:23.020544",
+  "per_probe": {
+    "1_shark_florida": {
+      "n": 7,
+      "mean_delta_weeks": 6.285714285714286,
+      "median_delta_weeks": 9.0,
+      "std_delta_weeks": 4.8550415622761225,
+      "ci_low_95": 2.857142857142857,
+      "ci_high_95": 9.428571428571429,
+      "frac_positive": 0.8571428571428571,
+      "frac_negative": 0.14285714285714285,
+      "disposition": "SUPPORTED"
+    },
+    "2_drowning_W65_W74": {
+      "n": 13,
+      "mean_delta_weeks": 3.3307692307692305,
+      "median_delta_weeks": 4.33,
+      "std_delta_weeks": 4.0130816536639715,
+      "ci_low_95": 1.3323076923076924,
+      "ci_high_95": 5.32923076923077,
+      "frac_positive": 0.6153846153846154,
+      "frac_negative": 0.07692307692307693,
+      "disposition": "PARTIAL"
+    },
+    "3_boating_V90_V94": {
+      "n": 13,
+      "mean_delta_weeks": 2.664615384615384,
+      "median_delta_weeks": 4.33,
+      "std_delta_weeks": 4.520120970697973,
+      "ci_low_95": 0.0,
+      "ci_high_95": 4.996153846153845,
+      "frac_positive": 0.6153846153846154,
+      "frac_negative": 0.07692307692307693,
+      "disposition": "PARTIAL"
+    },
+    "4_alligator": {
+      "n": 0,
+      "disposition": "DATA_UNAVAILABLE",
+      "note": "walk_back Entry 10 \u2014 FWC 404 + AU 403 at pull time"
+    },
+    "5_heatstroke_X30": {
+      "n": 13,
+      "mean_delta_weeks": 2.9976923076923074,
+      "median_delta_weeks": 4.33,
+      "std_delta_weeks": 4.466626530627177,
+      "ci_low_95": 0.6661538461538462,
+      "ci_high_95": 5.329230769230768,
+      "frac_positive": 0.6153846153846154,
+      "frac_negative": 0.15384615384615385,
+      "disposition": "NEG_CTRL_FAILED"
+    },
+    "6_sunburn_L55": {
+      "n": 3,
+      "mean_delta_weeks": 4.33,
+      "median_delta_weeks": 4.33,
+      "std_delta_weeks": 8.66,
+      "ci_low_95": -4.33,
+      "ci_high_95": 12.99,
+      "frac_positive": 0.6666666666666666,
+      "frac_negative": 0.3333333333333333,
+      "disposition": "NEG_CTRL_FAILED"
+    },
+    "7_influenza_ILI": {
+      "n": 15,
+      "mean_delta_weeks": -25.8,
+      "median_delta_weeks": -26.0,
+      "std_delta_weeks": 4.126568965687043,
+      "ci_low_95": -27.866666666666667,
+      "ci_high_95": -23.866666666666667,
+      "frac_positive": 0.0,
+      "frac_negative": 1.0,
+      "disposition": "ANTI_PHASE_PASSED"
+    },
+    "8_ski_trends": {
+      "n": 15,
+      "mean_delta_weeks": -26.6,
+      "median_delta_weeks": -27.0,
+      "std_delta_weeks": 1.0555973258234952,
+      "ci_low_95": -27.066666666666666,
+      "ci_high_95": -26.066666666666666,
+      "frac_positive": 0.0,
+      "frac_negative": 1.0,
+      "disposition": "ANTI_PHASE_PASSED"
+    }
+  },
+  "method_validated": {
+    "verdict": "METHOD_REFUTED",
+    "pos_count": 1,
+    "neg_count": 0,
+    "anti_count": 2,
+    "failures": [
+      "positive-mechanism: 1/4 SUPPORTED (need \u22653)",
+      "negative-control: 0/2 PASSED (need \u22651)"
+    ]
+  }
+}

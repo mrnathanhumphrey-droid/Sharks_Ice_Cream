@@ -1,0 +1,26 @@
+# Credentials — NEVER commit
+.env
+.env.local
+*.secret
+secrets/
+
+# Raw downloaded data — large (~2 GB), regeneratable from manifest
+data/raw/
+*.cache
+__pycache__/
+*.pyc
+
+# Logs are regeneratable from pipeline runs
+logs/
+
+# Build / IDE
+.vscode/
+.idea/
+*.egg-info/
+
+# Allow manifest itself (the SHA-256 record per pre-reg §3.5)
+!manifest.json
+
+# Paper drafts are author-owned; the v0.2 outline I (assistant) wrote stays local
+# until the author decides whether to use it as scaffolding
+docs/PAPER_v0.2_draft.md

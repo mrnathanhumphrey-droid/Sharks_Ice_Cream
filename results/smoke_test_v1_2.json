@@ -1,0 +1,583 @@
+{
+  "timestamp_utc": "2026-05-20T11:11:17.653351+00:00",
+  "gsaf_counts": [
+    {
+      "name": "new_york",
+      "geo": "US-NY",
+      "gsaf_n_unprovoked_2010_2024": 15,
+      "group": "us_atlantic"
+    },
+    {
+      "name": "new_jersey",
+      "geo": "US-NJ",
+      "gsaf_n_unprovoked_2010_2024": 5,
+      "group": "us_atlantic"
+    },
+    {
+      "name": "massachusetts",
+      "geo": "US-MA",
+      "gsaf_n_unprovoked_2010_2024": 4,
+      "group": "us_atlantic"
+    },
+    {
+      "name": "alabama",
+      "geo": "US-AL",
+      "gsaf_n_unprovoked_2010_2024": 6,
+      "group": "us_gulf"
+    },
+    {
+      "name": "louisiana",
+      "geo": "US-LA",
+      "gsaf_n_unprovoked_2010_2024": 4,
+      "group": "us_gulf"
+    },
+    {
+      "name": "oregon",
+      "geo": "US-OR",
+      "gsaf_n_unprovoked_2010_2024": 10,
+      "group": "us_pacific"
+    },
+    {
+      "name": "au_new_south_wales",
+      "geo": "AU-NSW",
+      "gsaf_n_unprovoked_2010_2024": 102,
+      "group": "au"
+    },
+    {
+      "name": "au_western_australia",
+      "geo": "AU-WA",
+      "gsaf_n_unprovoked_2010_2024": 97,
+      "group": "au"
+    },
+    {
+      "name": "au_queensland",
+      "geo": "AU-QLD",
+      "gsaf_n_unprovoked_2010_2024": 50,
+      "group": "au"
+    },
+    {
+      "name": "au_south_australia",
+      "geo": "AU-SA",
+      "gsaf_n_unprovoked_2010_2024": 20,
+      "group": "au"
+    },
+    {
+      "name": "au_victoria",
+      "geo": "AU-VIC",
+      "gsaf_n_unprovoked_2010_2024": 17,
+      "group": "au"
+    },
+    {
+      "name": "au_tasmania",
+      "geo": "AU-TAS",
+      "gsaf_n_unprovoked_2010_2024": 5,
+      "group": "au"
+    },
+    {
+      "name": "au_northern_territory",
+      "geo": "AU-NT",
+      "gsaf_n_unprovoked_2010_2024": 3,
+      "group": "au"
+    },
+    {
+      "name": "za_western_cape",
+      "geo": "ZA-WC",
+      "gsaf_n_unprovoked_2010_2024": 24,
+      "group": "za"
+    },
+    {
+      "name": "za_eastern_cape",
+      "geo": "ZA-EC",
+      "gsaf_n_unprovoked_2010_2024": 25,
+      "group": "za"
+    },
+    {
+      "name": "za_kwazulu_natal",
+      "geo": "ZA-KZN",
+      "gsaf_n_unprovoked_2010_2024": 8,
+      "group": "za"
+    },
+    {
+      "name": "nz",
+      "geo": "NZ",
+      "gsaf_n_unprovoked_2010_2024": 23,
+      "group": "nz"
+    }
+  ],
+  "trends_probes": [
+    {
+      "name": "new_york",
+      "geo": "US-NY",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 58.60377358490566,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 15,
+      "group": "us_atlantic"
+    },
+    {
+      "name": "new_jersey",
+      "geo": "US-NJ",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 55.320754716981135,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 5,
+      "group": "us_atlantic"
+    },
+    {
+      "name": "massachusetts",
+      "geo": "US-MA",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 50.18867924528302,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 4,
+      "group": "us_atlantic"
+    },
+    {
+      "name": "alabama",
+      "geo": "US-AL",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 51.301886792452834,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 6,
+      "group": "us_gulf"
+    },
+    {
+      "name": "louisiana",
+      "geo": "US-LA",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 63.509433962264154,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 4,
+      "group": "us_gulf"
+    },
+    {
+      "name": "oregon",
+      "geo": "US-OR",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 55.471698113207545,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 10,
+      "group": "us_pacific"
+    },
+    {
+      "name": "au_new_south_wales",
+      "geo": "AU-NSW",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 75.47169811320755,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 102,
+      "group": "au"
+    },
+    {
+      "name": "au_western_australia",
+      "geo": "AU-WA",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 50.24528301886792,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 97,
+      "group": "au"
+    },
+    {
+      "name": "au_queensland",
+      "geo": "AU-QLD",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 78.83018867924528,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 50,
+      "group": "au"
+    },
+    {
+      "name": "au_south_australia",
+      "geo": "AU-SA",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 47.45283018867924,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 20,
+      "group": "au"
+    },
+    {
+      "name": "au_victoria",
+      "geo": "AU-VIC",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 55.60377358490566,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 17,
+      "group": "au"
+    },
+    {
+      "name": "au_tasmania",
+      "geo": "AU-TAS",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 60.15094339622642,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 5,
+      "group": "au"
+    },
+    {
+      "name": "au_northern_territory",
+      "geo": "AU-NT",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 57.283018867924525,
+      "n_nonzero_weeks": 43,
+      "resolution_ok": true,
+      "gsaf_n": 3,
+      "group": "au"
+    },
+    {
+      "name": "za_western_cape",
+      "geo": "ZA-WC",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 51.528301886792455,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 24,
+      "group": "za"
+    },
+    {
+      "name": "za_eastern_cape",
+      "geo": "ZA-EC",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 51.60377358490566,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 25,
+      "group": "za"
+    },
+    {
+      "name": "za_kwazulu_natal",
+      "geo": "ZA-KZN",
+      "status": "error",
+      "error_type": "ResponseError",
+      "error": "The request failed: Google returned a response with code 400",
+      "gsaf_n": 8,
+      "group": "za"
+    },
+    {
+      "name": "nz",
+      "geo": "NZ",
+      "status": "ok",
+      "n_weeks": 53,
+      "max_value": 100.0,
+      "mean_value": 64.0,
+      "n_nonzero_weeks": 53,
+      "resolution_ok": true,
+      "gsaf_n": 23,
+      "group": "nz"
+    }
+  ],
+  "noaa_probes": [
+    {
+      "state": "new_york",
+      "fips": "36",
+      "status": "ok",
+      "n_records_2023": 1593,
+      "estimated_pages_per_year": 2,
+      "estimated_total_pages_15yr": 30
+    },
+    {
+      "state": "new_jersey",
+      "fips": "34",
+      "status": "ok",
+      "n_records_2023": 364,
+      "estimated_pages_per_year": 1,
+      "estimated_total_pages_15yr": 15
+    },
+    {
+      "state": "massachusetts",
+      "fips": "25",
+      "status": "ok",
+      "n_records_2023": 364,
+      "estimated_pages_per_year": 1,
+      "estimated_total_pages_15yr": 15
+    },
+    {
+      "state": "alabama",
+      "fips": "01",
+      "status": "ok",
+      "n_records_2023": 2548,
+      "estimated_pages_per_year": 3,
+      "estimated_total_pages_15yr": 45
+    },
+    {
+      "state": "louisiana",
+      "fips": "22",
+      "status": "ok",
+      "n_records_2023": 2912,
+      "estimated_pages_per_year": 3,
+      "estimated_total_pages_15yr": 45
+    },
+    {
+      "state": "oregon",
+      "fips": "41",
+      "status": "ok",
+      "n_records_2023": 71570,
+      "estimated_pages_per_year": 72,
+      "estimated_total_pages_15yr": 1080
+    }
+  ],
+  "decisions": [
+    {
+      "name": "new_york",
+      "geo": "US-NY",
+      "group": "us_atlantic",
+      "gsaf_n": 15,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 58.60377358490566,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "new_jersey",
+      "geo": "US-NJ",
+      "group": "us_atlantic",
+      "gsaf_n": 5,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 55.320754716981135,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "massachusetts",
+      "geo": "US-MA",
+      "group": "us_atlantic",
+      "gsaf_n": 4,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 50.18867924528302,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "alabama",
+      "geo": "US-AL",
+      "group": "us_gulf",
+      "gsaf_n": 6,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 51.301886792452834,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "louisiana",
+      "geo": "US-LA",
+      "group": "us_gulf",
+      "gsaf_n": 4,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 63.509433962264154,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "oregon",
+      "geo": "US-OR",
+      "group": "us_pacific",
+      "gsaf_n": 10,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 55.471698113207545,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "au_new_south_wales",
+      "geo": "AU-NSW",
+      "group": "au",
+      "gsaf_n": 102,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 75.47169811320755,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "au_western_australia",
+      "geo": "AU-WA",
+      "group": "au",
+      "gsaf_n": 97,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 50.24528301886792,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "au_queensland",
+      "geo": "AU-QLD",
+      "group": "au",
+      "gsaf_n": 50,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 78.83018867924528,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "au_south_australia",
+      "geo": "AU-SA",
+      "group": "au",
+      "gsaf_n": 20,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 47.45283018867924,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "au_victoria",
+      "geo": "AU-VIC",
+      "group": "au",
+      "gsaf_n": 17,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 55.60377358490566,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "au_tasmania",
+      "geo": "AU-TAS",
+      "group": "au",
+      "gsaf_n": 5,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 60.15094339622642,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "au_northern_territory",
+      "geo": "AU-NT",
+      "group": "au",
+      "gsaf_n": 3,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 43,
+      "max_value": 100.0,
+      "mean_value": 57.283018867924525,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "za_western_cape",
+      "geo": "ZA-WC",
+      "group": "za",
+      "gsaf_n": 24,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 51.528301886792455,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "za_eastern_cape",
+      "geo": "ZA-EC",
+      "group": "za",
+      "gsaf_n": 25,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 51.60377358490566,
+      "include": true,
+      "drop_reason": ""
+    },
+    {
+      "name": "za_kwazulu_natal",
+      "geo": "ZA-KZN",
+      "group": "za",
+      "gsaf_n": 8,
+      "trends_status": "error",
+      "n_weeks": 0,
+      "n_nonzero": 0,
+      "max_value": 0,
+      "mean_value": 0,
+      "include": false,
+      "drop_reason": "trends=error"
+    },
+    {
+      "name": "nz",
+      "geo": "NZ",
+      "group": "nz",
+      "gsaf_n": 23,
+      "trends_status": "ok",
+      "n_weeks": 53,
+      "n_nonzero": 53,
+      "max_value": 100.0,
+      "mean_value": 64.0,
+      "include": true,
+      "drop_reason": ""
+    }
+  ]
+}

@@ -1,0 +1,6134 @@
+{
+  "entries": [
+    {
+      "local_path": "data\\raw\\sharks_gsaf\\gsaf_full.xls",
+      "source_url": "http://sharkattackfile.net/spreadsheets/GSAF5.xls",
+      "sha256": "9790730e0dee1cca930518324affd77eb725db2cbef797e8f7cb7667b25f1fa7",
+      "size_bytes": 5529088,
+      "retrieved_at": "2026-05-19T17:39:27.532706+00:00",
+      "params": {},
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/vnd.ms-excel"
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\florida.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "f58425b1b72f485dd83b80cf64dada05ce89d90f7eb1d7ece0e190e7f4028183",
+      "size_bytes": 22652,
+      "retrieved_at": "2026-05-19T17:41:00.376811+00:00",
+      "params": {
+        "region": "florida",
+        "geo": "US-FL",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2021.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data?datasetid=GHCND&locationid=FIPS%3A06&datatypeid=TAVG&startdate=2021-01-01&enddate=2021-12-31&units=standard&limit=1000",
+      "sha256": "510e52d37236a5c7f1db1fd7c24eb404a4209892af6da4c07c85aed8600529e0",
+      "size_bytes": 112079,
+      "retrieved_at": "2026-05-19T17:42:16.670918+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2021-01-01",
+        "enddate": "2021-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2022.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data?datasetid=GHCND&locationid=FIPS%3A06&datatypeid=TAVG&startdate=2022-01-01&enddate=2022-12-31&units=standard&limit=1000",
+      "sha256": "c57ecaba17884491c4eee8d38ea61f74729864e6f521389d692a0a6c4fd9455d",
+      "size_bytes": 112071,
+      "retrieved_at": "2026-05-19T17:42:18.210709+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2022-01-01",
+        "enddate": "2022-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2023.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data?datasetid=GHCND&locationid=FIPS%3A06&datatypeid=TAVG&startdate=2023-01-01&enddate=2023-12-31&units=standard&limit=1000",
+      "sha256": "83f9c696c98c704745bb10e4f0b151b1b2f0017b83e50f91fad2609b396b6323",
+      "size_bytes": 112079,
+      "retrieved_at": "2026-05-19T17:42:19.770924+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2023-01-01",
+        "enddate": "2023-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2024.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data?datasetid=GHCND&locationid=FIPS%3A06&datatypeid=TAVG&startdate=2024-01-01&enddate=2024-12-31&units=standard&limit=1000",
+      "sha256": "3ad1de8b1765a4d89e7b3b999c9ca4e07bc46bcfe2e473af94e488648c9926c6",
+      "size_bytes": 112079,
+      "retrieved_at": "2026-05-19T17:42:21.551666+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2024-01-01",
+        "enddate": "2024-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2025.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data?datasetid=GHCND&locationid=FIPS%3A06&datatypeid=TAVG&startdate=2025-01-01&enddate=2025-12-31&units=standard&limit=1000",
+      "sha256": "3b6e37a5bb688329071a7f989b7dcdd5ec74f2bd620e897c00b4f2c0080b6128",
+      "size_bytes": 112122,
+      "retrieved_at": "2026-05-19T17:42:23.174901+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2025-01-01",
+        "enddate": "2025-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2026.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data?datasetid=GHCND&locationid=FIPS%3A06&datatypeid=TAVG&startdate=2026-01-01&enddate=2026-12-31&units=standard&limit=1000",
+      "sha256": "5990d9f22bf33767d0adb9292dce47e035e8fd4e6fee899108edaa06c20b2fa3",
+      "size_bytes": 112141,
+      "retrieved_at": "2026-05-19T17:42:24.589875+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2026-01-01",
+        "enddate": "2026-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\north_carolina.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "937e3495ccaf858338e9aa884c2a9a69d0b34dd1e871b8fbaad3effbfbff8769",
+      "size_bytes": 22652,
+      "retrieved_at": "2026-05-19T17:42:44.969758+00:00",
+      "params": {
+        "region": "north_carolina",
+        "geo": "US-NC",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\south_carolina.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "9f95d9c8c22d195ef956307c4290370502bacef0e65ca40a83503be8d4ddbf51",
+      "size_bytes": 22652,
+      "retrieved_at": "2026-05-19T17:44:30.138894+00:00",
+      "params": {
+        "region": "south_carolina",
+        "geo": "US-SC",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2010.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "4c2c59af295350adfd07d0583cb2687cc735401f4931e657b804ca98559d861e",
+      "size_bytes": 748708,
+      "retrieved_at": "2026-05-19T17:45:49.068155+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2010-01-01",
+        "enddate": "2010-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 6136,
+        "pagination_pages": 7
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2011.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "53892c7daf688efe223a6ff8dcbd2f48e1fc7ebeafe331ec741b09cf5c3d2988",
+      "size_bytes": 738822,
+      "retrieved_at": "2026-05-19T17:46:07.932271+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2011-01-01",
+        "enddate": "2011-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 6055,
+        "pagination_pages": 7
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\georgia.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "e595920765bf5e48cfd32c33ab61c366b2e78667a7bd2e532419bf3127c503cb",
+      "size_bytes": 22652,
+      "retrieved_at": "2026-05-19T17:46:16.746161+00:00",
+      "params": {
+        "region": "georgia",
+        "geo": "US-GA",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2012.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "361b0252903c166b9f82953b94f4c5d40d79a7a509b14b82490c7954f15cb6be",
+      "size_bytes": 669526,
+      "retrieved_at": "2026-05-19T17:46:23.115181+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2012-01-01",
+        "enddate": "2012-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5487,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2013.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "77ecda4f3476e8ad21a4056d60069abdc5e449a43748c3e3362545fa6f384029",
+      "size_bytes": 596936,
+      "retrieved_at": "2026-05-19T17:46:36.465657+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2013-01-01",
+        "enddate": "2013-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 4892,
+        "pagination_pages": 5
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2014.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "476454414e8ed2ea8b1b6ec6e5b9aa75723ffcfab98810bd2a04a6c0b4050f0b",
+      "size_bytes": 632072,
+      "retrieved_at": "2026-05-19T17:46:51.555479+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2014-01-01",
+        "enddate": "2014-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5180,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2015.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "9dd1b87711c09422e3206064ba66fdff26e1355c0bf53d6c371bf185fc4a07d5",
+      "size_bytes": 652446,
+      "retrieved_at": "2026-05-19T17:47:06.706975+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2015-01-01",
+        "enddate": "2015-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5347,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2016.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "5f0b19d336ecc3002ee8958f1eec4c1ace6e9933dd4e2b28bc13b5528680886a",
+      "size_bytes": 709054,
+      "retrieved_at": "2026-05-19T17:47:21.989795+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2016-01-01",
+        "enddate": "2016-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5811,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2017.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "d341b4a9bbdb8b6b0ea4835f031632463c5a74e67ccc7cb0e39b8758f801b0c1",
+      "size_bytes": 712348,
+      "retrieved_at": "2026-05-19T17:47:38.088671+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2017-01-01",
+        "enddate": "2017-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5838,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2018.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "1bc6eb1594bad369e3246af11f5f09ea117355abdd6604bdb5757ecc54efc331",
+      "size_bytes": 708932,
+      "retrieved_at": "2026-05-19T17:47:53.533458+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2018-01-01",
+        "enddate": "2018-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5810,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\california.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "f6c5f7f7d4719736eb36db8a4f47f0307af61ab42c63bce668fa05ab15bdbc93",
+      "size_bytes": 22653,
+      "retrieved_at": "2026-05-19T17:48:04.800523+00:00",
+      "params": {
+        "region": "california",
+        "geo": "US-CA",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2019.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "4c9e7e633ed8e44694d753bca0888ea548b5635734c514d1a18ae1581e0f73b2",
+      "size_bytes": 706736,
+      "retrieved_at": "2026-05-19T17:48:08.147229+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2019-01-01",
+        "enddate": "2019-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5792,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2020.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "640e29983d7e45d904ec965a8545878e88f2cf5f12675b4e520b5d70ac1103c0",
+      "size_bytes": 706004,
+      "retrieved_at": "2026-05-19T17:48:22.900038+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2020-01-01",
+        "enddate": "2020-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5786,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2021.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "7812e7f38245d3f891ba1a356defa5169c2a761d7497b6990362d4901176211c",
+      "size_bytes": 676846,
+      "retrieved_at": "2026-05-19T17:48:38.121848+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2021-01-01",
+        "enddate": "2021-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5547,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2022.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "961ca14299eb1b5898cd7f1ff33ff2b66c4c675e08a9d0895eb106e021ee2ac2",
+      "size_bytes": 711616,
+      "retrieved_at": "2026-05-19T17:48:54.031306+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2022-01-01",
+        "enddate": "2022-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5832,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2023.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "04275c1a95a8431787849a4198b029c3b925d06cfe38e7af0f46c403a6b9002c",
+      "size_bytes": 710152,
+      "retrieved_at": "2026-05-19T17:49:13.762544+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2023-01-01",
+        "enddate": "2023-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5820,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2024.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "ce880d4982bf5451e32c1a392b5063d817f91e86a90eef5ba45488b398cfc102",
+      "size_bytes": 713080,
+      "retrieved_at": "2026-05-19T17:49:29.484547+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2024-01-01",
+        "enddate": "2024-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5844,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\texas.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "97f7752fbbaef114114d69f12781da01c13e4de7c5142591ad5269e20b8e93a5",
+      "size_bytes": 22652,
+      "retrieved_at": "2026-05-19T17:49:52.191468+00:00",
+      "params": {
+        "region": "texas",
+        "geo": "US-TX",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2025.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "97f533d195b22010ae312811de5b629c91853aeca97f36242a1c3ee8039d6ca8",
+      "size_bytes": 1421263,
+      "retrieved_at": "2026-05-19T17:49:58.817573+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2025-01-01",
+        "enddate": "2025-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11601,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\florida_2026.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "54bdf25e4801f42fc2c066b5cb1c7d4c1970ca6c34d0a4837e7cdd14c09755d0",
+      "size_bytes": 530777,
+      "retrieved_at": "2026-05-19T17:50:10.544383+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:12",
+        "datatypeid": "TAVG",
+        "startdate": "2026-01-01",
+        "enddate": "2026-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 4331,
+        "pagination_pages": 5
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2010.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "72ed7a613588193739f206e9428d2a08dad7ccc8ee4bc1a763c91ff4ac43b0c4",
+      "size_bytes": 1472898,
+      "retrieved_at": "2026-05-19T17:50:44.235206+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2010-01-01",
+        "enddate": "2010-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 12072,
+        "pagination_pages": 13
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2011.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "1dd1cd165aeb1d6e1a71eabbe06cd2947b48dafb8dd71f8d61b661e6bc785440",
+      "size_bytes": 1496688,
+      "retrieved_at": "2026-05-19T17:51:13.765442+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2011-01-01",
+        "enddate": "2011-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 12267,
+        "pagination_pages": 13
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\alaska.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "af0c6b3b3aa56c751ba78a8411e0a11f8870dbfe088c74402bd7521d95d1b0ec",
+      "size_bytes": 22618,
+      "retrieved_at": "2026-05-19T17:51:34.543639+00:00",
+      "params": {
+        "region": "alaska",
+        "geo": "US-AK",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2012.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "55e17623e88e0dcaf5968a7c3255999f963a2b4c30e08deb6f68c1a887190908",
+      "size_bytes": 1464602,
+      "retrieved_at": "2026-05-19T17:51:39.538918+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2012-01-01",
+        "enddate": "2012-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 12004,
+        "pagination_pages": 13
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2013.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "1532730ddb5f87a27c6b4d3824ba7c3e18e6eb26210496d63ddacd4254e62463",
+      "size_bytes": 1199253,
+      "retrieved_at": "2026-05-19T17:51:59.186603+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2013-01-01",
+        "enddate": "2013-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 9829,
+        "pagination_pages": 10
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2014.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "83cd03451381331c6b648b1952d8006140c838104e786d96fb510bee95f0813c",
+      "size_bytes": 1327591,
+      "retrieved_at": "2026-05-19T17:52:22.408904+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2014-01-01",
+        "enddate": "2014-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 10881,
+        "pagination_pages": 11
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2015.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "dc70d3ffccb9dbec02b8bf45cc0d3f400eb156eae45c0dd4a047209e1b91e3a6",
+      "size_bytes": 1385681,
+      "retrieved_at": "2026-05-19T17:52:46.816677+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2015-01-01",
+        "enddate": "2015-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11357,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2016.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "50e76f87a32fbc3f3ad35ae11fbd5a8a9f7786b57efab21d6f9bf392ac82d302",
+      "size_bytes": 1180954,
+      "retrieved_at": "2026-05-19T17:53:06.321302+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2016-01-01",
+        "enddate": "2016-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 9679,
+        "pagination_pages": 10
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\el_paso_dma.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "cb892fc693c2fe217319df77a08982d8d9d3f172d0fd4776753ada1e5c1439b7",
+      "size_bytes": 22566,
+      "retrieved_at": "2026-05-19T17:53:15.835103+00:00",
+      "params": {
+        "region": "el_paso_dma",
+        "geo": "US-TX-765",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2017.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "1ec7905b4f09aa303aa3415716f2a3465ddb0b21f311a89ac8eb0db8e827b99f",
+      "size_bytes": 1419950,
+      "retrieved_at": "2026-05-19T17:53:29.711592+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2017-01-01",
+        "enddate": "2017-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11638,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2018.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "01476dabbc9401f21b47c02eada89f14ac52baa4de2ef41dd954903be686aedc",
+      "size_bytes": 1408237,
+      "retrieved_at": "2026-05-19T17:53:53.759997+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2018-01-01",
+        "enddate": "2018-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11542,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2019.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "119fab2bba50945421cfce2bff39db830af4eaf45d54141cddfa15250585c570",
+      "size_bytes": 1424830,
+      "retrieved_at": "2026-05-19T17:54:18.381426+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2019-01-01",
+        "enddate": "2019-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11678,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2020.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "ec29f9a0d006e093043cde25c29cddcdf56308763f47cf8621fd32b57a417b25",
+      "size_bytes": 1387742,
+      "retrieved_at": "2026-05-19T17:54:42.429171+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2020-01-01",
+        "enddate": "2020-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11374,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\anchorage_dma.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "3a3365730ed21de331b5a38ab31c36d8fbc87956bb1e5fae77d7f980c6f86129",
+      "size_bytes": 22593,
+      "retrieved_at": "2026-05-19T17:54:57.370022+00:00",
+      "params": {
+        "region": "anchorage_dma",
+        "geo": "US-AK-743",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2021.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "72b5e8445cebad1758df47bb206b4bf9a52889864fb7aeac7f263d46b1b8ba7c",
+      "size_bytes": 1348214,
+      "retrieved_at": "2026-05-19T17:55:06.080306+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2021-01-01",
+        "enddate": "2021-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11050,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2022.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "a58626ab750097e651370dda42369e96e72e110546b9ee221a5972c5f121f117",
+      "size_bytes": 1335525,
+      "retrieved_at": "2026-05-19T17:55:27.781419+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2022-01-01",
+        "enddate": "2022-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 10946,
+        "pagination_pages": 11
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2023.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "7109c8f76ff57b74c638ec1a31d45ef2867f0f32c10c9095c85b7ec93f2f9436",
+      "size_bytes": 1331012,
+      "retrieved_at": "2026-05-19T17:55:49.587081+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2023-01-01",
+        "enddate": "2023-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 10909,
+        "pagination_pages": 11
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2024.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "bc950240f2249062fbb795e44e7d913a819c17f7ebb072999c7b5328e1bc0c56",
+      "size_bytes": 1337471,
+      "retrieved_at": "2026-05-19T17:56:10.793340+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2024-01-01",
+        "enddate": "2024-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 10962,
+        "pagination_pages": 11
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2025.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "8f3fc6427ae6ace56176f977e169501b995c5677fbecd9301585d095238defb9",
+      "size_bytes": 1818460,
+      "retrieved_at": "2026-05-19T17:56:39.026577+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2025-01-01",
+        "enddate": "2025-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 14872,
+        "pagination_pages": 15
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\north_carolina_2026.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "9e72bdf74e5d122c41847776d9dfbbd02b6fe0b6bcfbdd5442d709f728d0dc18",
+      "size_bytes": 658518,
+      "retrieved_at": "2026-05-19T17:56:46.283718+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:37",
+        "datatypeid": "TAVG",
+        "startdate": "2026-01-01",
+        "enddate": "2026-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5384,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2010.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "4404d848462d63a111b6ced389aaef34d45d6ae82be76fc762479d1637a24475",
+      "size_bytes": 263266,
+      "retrieved_at": "2026-05-19T17:56:52.328668+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2010-01-01",
+        "enddate": "2010-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2157,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2011.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "9c838ddced23928f5f055f5d23d7a4527f27887d049d396d6403fcbdff836cb1",
+      "size_bytes": 258386,
+      "retrieved_at": "2026-05-19T17:57:00.272883+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2011-01-01",
+        "enddate": "2011-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2117,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2012.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "6638e5a3538abd6c9e4c92408bc8ff7f3652679e20a3bc02a9638a3103e71538",
+      "size_bytes": 267170,
+      "retrieved_at": "2026-05-19T17:57:06.051261+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2012-01-01",
+        "enddate": "2012-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2189,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2013.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "047f3ef1a6dcaf4aa06976d87f5f83667382ed42935d7b5de691708dcf35cdf1",
+      "size_bytes": 224226,
+      "retrieved_at": "2026-05-19T17:57:09.723481+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2013-01-01",
+        "enddate": "2013-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1837,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2014.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "ab1275b341b6c7c1883cef920865e43615acf5af3ff5d1727b8a575517630fff",
+      "size_bytes": 266560,
+      "retrieved_at": "2026-05-19T17:57:15.339942+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2014-01-01",
+        "enddate": "2014-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2184,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2015.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "4dc4dd98834421b28d146d4a397e95b8adba74879fa571eca81ad03f8a2d7d6c",
+      "size_bytes": 260216,
+      "retrieved_at": "2026-05-19T17:57:20.878835+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2015-01-01",
+        "enddate": "2015-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2132,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2016.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "e8e9a82bac62eaed3b37f05aeddb4e3ed256dc383b129f59b4477842ed087459",
+      "size_bytes": 267048,
+      "retrieved_at": "2026-05-19T17:57:26.516737+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2016-01-01",
+        "enddate": "2016-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2188,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2017.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "64fd70c5191f92c0a2ece3e83a1ad430f57e7bae06471949e6d7a769e902973c",
+      "size_bytes": 264978,
+      "retrieved_at": "2026-05-19T17:57:32.086512+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2017-01-01",
+        "enddate": "2017-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2171,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2018.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "649ac1a9769e06b9b0591442d5a3c3bc134a2a19dd97fb3f2842400c46886eb5",
+      "size_bytes": 266194,
+      "retrieved_at": "2026-05-19T17:57:37.670880+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2018-01-01",
+        "enddate": "2018-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2181,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2019.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "61228dff7b9d214fb1f39702c7bdeac6c36fbbf5385a365647d067397af1500e",
+      "size_bytes": 267292,
+      "retrieved_at": "2026-05-19T17:57:43.193659+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2019-01-01",
+        "enddate": "2019-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2190,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2020.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "4fddef5055f659fe93460fd01ad463ee7d8085a1093fc292aaf64cc9b48c444a",
+      "size_bytes": 266926,
+      "retrieved_at": "2026-05-19T17:57:48.839081+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2020-01-01",
+        "enddate": "2020-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2187,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2021.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "b2cbcfa312e6e3604a7d25cdd8dfa613353fe5f35d36b4de9a401d8c11513d8c",
+      "size_bytes": 265096,
+      "retrieved_at": "2026-05-19T17:57:54.588055+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2021-01-01",
+        "enddate": "2021-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2172,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2022.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "dd310a2f33e9b71b311c06889a8a5985194549803481b1c1728ffef4854fcbf7",
+      "size_bytes": 265462,
+      "retrieved_at": "2026-05-19T17:58:00.326807+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2022-01-01",
+        "enddate": "2022-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2175,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2023.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "37a5a9a92d39cb31713986bfff5a46a51471823adddc4a0d7e91d670ab309915",
+      "size_bytes": 266560,
+      "retrieved_at": "2026-05-19T17:58:06.158351+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2023-01-01",
+        "enddate": "2023-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2184,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2024.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "2d8f43969c27c96f2b773d197f8d07d61218026a435a7e785189007946aec275",
+      "size_bytes": 264852,
+      "retrieved_at": "2026-05-19T17:58:11.706995+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2024-01-01",
+        "enddate": "2024-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2170,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2025.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "b7b76bbb31ee092ee8535cef5e7581c4f1a01cc240bcf6504716494aae455883",
+      "size_bytes": 692756,
+      "retrieved_at": "2026-05-19T17:58:22.466807+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2025-01-01",
+        "enddate": "2025-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5649,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\south_carolina_2026.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "08dde4bfc5723628e3b767f4d0d50417e276514b012df870a0d637ef5ab46996",
+      "size_bytes": 234889,
+      "retrieved_at": "2026-05-19T17:58:24.879268+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:45",
+        "datatypeid": "TAVG",
+        "startdate": "2026-01-01",
+        "enddate": "2026-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1915,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2010.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "d8f651007d8c6f97b8f4776ec6a4cbc3f02f4af55af9f85737e03b0304f8c20f",
+      "size_bytes": 1368709,
+      "retrieved_at": "2026-05-19T17:58:51.049870+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2010-01-01",
+        "enddate": "2010-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11215,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2011.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "f23b785700be670f4071b86b9049e8b966989475272d51cf21f90732bf4664e9",
+      "size_bytes": 1372247,
+      "retrieved_at": "2026-05-19T17:59:13.800211+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2011-01-01",
+        "enddate": "2011-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11244,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2012.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "d85ddb22b8b0354b03d4a9db5677f4d2f5dcb8a121e25989c7c75b35e8e19c62",
+      "size_bytes": 1381521,
+      "retrieved_at": "2026-05-19T17:59:36.445487+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2012-01-01",
+        "enddate": "2012-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11320,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2013.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "64233f5f02a01de08f39e03e3a48058984f191a9300865d4b4dfddd0d1324d53",
+      "size_bytes": 1328570,
+      "retrieved_at": "2026-05-19T17:59:57.184431+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2013-01-01",
+        "enddate": "2013-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 10886,
+        "pagination_pages": 11
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2014.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "4a0c95079f81f6d5164904d0534c804bf7fb916043d9c1c86a0e8b2aad8e1e1c",
+      "size_bytes": 1377977,
+      "retrieved_at": "2026-05-19T18:00:25.382135+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2014-01-01",
+        "enddate": "2014-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11291,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2015.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "84f37ef1ba6c2fd6b0681ac5091aed301c4a711c3c059c32ccf783e571fff426",
+      "size_bytes": 1373342,
+      "retrieved_at": "2026-05-19T18:00:53.809361+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2015-01-01",
+        "enddate": "2015-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11253,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2016.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "c7cc125f903d340456e05c43f399b39e699b371cd154a432a8637ba64f4fef17",
+      "size_bytes": 1360169,
+      "retrieved_at": "2026-05-19T18:01:41.924173+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2016-01-01",
+        "enddate": "2016-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11145,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2017.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "92acfcac773f8b57867dfc1c37a047038989bb4c47079a15ae4fec46f562f1c4",
+      "size_bytes": 1374077,
+      "retrieved_at": "2026-05-19T18:02:43.687503+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2017-01-01",
+        "enddate": "2017-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11259,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2018.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "3fe817b4350a055bfa7ba02eb7cdb5498452fc4192e01c26afe6d02e16327be1",
+      "size_bytes": 1357483,
+      "retrieved_at": "2026-05-19T18:03:49.862480+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2018-01-01",
+        "enddate": "2018-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11123,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2019.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "155a1261db6709a047ac53c0b7616d533d5b9e1369e1ba2174425a007caeac6f",
+      "size_bytes": 1380909,
+      "retrieved_at": "2026-05-19T18:05:09.261912+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2019-01-01",
+        "enddate": "2019-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11315,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2020.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "8c3270fa099a04fdfefa9bde885ff88c260820d341e7b7364263894df55722f9",
+      "size_bytes": 1364196,
+      "retrieved_at": "2026-05-19T18:05:58.200997+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2020-01-01",
+        "enddate": "2020-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 11178,
+        "pagination_pages": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2021.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "fa5af1048d8693a446d1f98a2b940b40888a83d0b76efafaf3b27e4afdd06ca8",
+      "size_bytes": 1328713,
+      "retrieved_at": "2026-05-19T18:06:33.013711+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2021-01-01",
+        "enddate": "2021-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 10887,
+        "pagination_pages": 11
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2022.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "0f5879855d6336e2011d0975b9d64f436bdf6bfd3e7f9a1028c1f8426bcc90c1",
+      "size_bytes": 1322344,
+      "retrieved_at": "2026-05-19T18:06:56.664579+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2022-01-01",
+        "enddate": "2022-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 10835,
+        "pagination_pages": 11
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2023.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "f60a9c5586dd11e88155d8b39b46e51b319bf951f1e32f32e720203d949ea502",
+      "size_bytes": 1286234,
+      "retrieved_at": "2026-05-19T18:07:20.853972+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2023-01-01",
+        "enddate": "2023-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 10539,
+        "pagination_pages": 11
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2024.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "804269ccad7b63e85898fb4df3c2a4d3cfdb2499af5a8321a89af626f94e6b06",
+      "size_bytes": 1291962,
+      "retrieved_at": "2026-05-19T18:07:45.551468+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2024-01-01",
+        "enddate": "2024-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 10586,
+        "pagination_pages": 11
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2025.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "bfe6b85c8498d145e949a6002c45022dfbf08cc4516e2975a45636a3cb16ba1e",
+      "size_bytes": 1603044,
+      "retrieved_at": "2026-05-19T18:08:14.582118+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2025-01-01",
+        "enddate": "2025-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 13115,
+        "pagination_pages": 14
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\georgia_2026.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "73c9706512ed76042f41caef76e6efc227f817ba2b671d433dd39b47e5ee18cb",
+      "size_bytes": 564060,
+      "retrieved_at": "2026-05-19T18:08:20.951908+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:13",
+        "datatypeid": "TAVG",
+        "startdate": "2026-01-01",
+        "enddate": "2026-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 4614,
+        "pagination_pages": 5
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2010.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "41a197b6cecf8e0c7ffd122ed695ca48fd8cb5f51183cb93a74dafdb66c8a96d",
+      "size_bytes": 14251769,
+      "retrieved_at": "2026-05-19T18:12:55.763130+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2010-01-01",
+        "enddate": "2010-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 116815,
+        "pagination_pages": 117
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2011.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "797994ea9f05038067b1fc75537aa24b26c690a4a17b6ca3e01d2d29093bc2d3",
+      "size_bytes": 13936305,
+      "retrieved_at": "2026-05-19T18:16:59.350788+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2011-01-01",
+        "enddate": "2011-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 114226,
+        "pagination_pages": 115
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2012.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "a03b090b5a52a3bd37d6440445041d222473052d5f473669f61bc31aee205ae4",
+      "size_bytes": 13818291,
+      "retrieved_at": "2026-05-19T18:21:03.366041+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2012-01-01",
+        "enddate": "2012-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 113262,
+        "pagination_pages": 114
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2013.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "7e9a43ececce05afeb7fb7b1eaeeec7dfad42e07b4bbfe3b66dd90755c46619b",
+      "size_bytes": 13212148,
+      "retrieved_at": "2026-05-19T18:24:47.421066+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2013-01-01",
+        "enddate": "2013-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 108293,
+        "pagination_pages": 109
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2014.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "732f2375b1407cb09339dab59e3cc6787cb105720918eb716c59b2f65dc0b12f",
+      "size_bytes": 13436256,
+      "retrieved_at": "2026-05-19T18:28:37.836127+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2014-01-01",
+        "enddate": "2014-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 110132,
+        "pagination_pages": 111
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2015.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "2d51e14091d561dd8b96278ea4bd850df43afb2322f8c6d7da29a45bc8ceaa7a",
+      "size_bytes": 13367495,
+      "retrieved_at": "2026-05-19T18:32:28.106867+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2015-01-01",
+        "enddate": "2015-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 109568,
+        "pagination_pages": 110
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2016.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "6f170204f32f853f5df35c94a987785248178b3ce75cc86cd99b6425a3c1bf1b",
+      "size_bytes": 13095240,
+      "retrieved_at": "2026-05-19T18:36:09.921337+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2016-01-01",
+        "enddate": "2016-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 107337,
+        "pagination_pages": 108
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2017.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "14fad6ed8b27419d2903af7cea8372bd71d626205ea61c06a2751102133e1a13",
+      "size_bytes": 5246115,
+      "retrieved_at": "2026-05-19T18:38:06.982787+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2017-01-01",
+        "enddate": "2017-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 43000,
+        "pagination_pages": 43
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2018.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "23d97044de4ac6be20260d3b139415c0a88ba66378fcef18e81c7507a16db47a",
+      "size_bytes": 13309590,
+      "retrieved_at": "2026-05-19T18:42:07.724008+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2018-01-01",
+        "enddate": "2018-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 109094,
+        "pagination_pages": 110
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2019.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "d77de87c6a51e2434c914fed503c2391f6ffe374fdf05f0bc9de6d0c6acfe684",
+      "size_bytes": 13209884,
+      "retrieved_at": "2026-05-19T18:45:51.730490+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2019-01-01",
+        "enddate": "2019-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 108276,
+        "pagination_pages": 109
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\california_2020.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "c3288f0d2ebf086d6eac5fe2a9356df25e0d22890e75830be1f58716c19bc5d2",
+      "size_bytes": 13302750,
+      "retrieved_at": "2026-05-19T18:49:38.666821+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:06",
+        "datatypeid": "TAVG",
+        "startdate": "2020-01-01",
+        "enddate": "2020-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 109037,
+        "pagination_pages": 110
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2010.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "cdebe0cf6c04f1f4c69ef88f1a567bb1030578d4a0ebd914e2af216c6fd5bf21",
+      "size_bytes": 2298592,
+      "retrieved_at": "2026-05-20T02:20:18.983797+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2010-01-01",
+        "enddate": "2010-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18837,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2011.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "7d259c01f0e542aee3f7d4593bb731e2473a0f41a6e7b69861f1acf7ab2fbf60",
+      "size_bytes": 2307249,
+      "retrieved_at": "2026-05-20T02:20:59.519007+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2011-01-01",
+        "enddate": "2011-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18908,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2012.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "e19cf02ad8813f282be5618b325e935393d87bb05071a245c70963240cbd5911",
+      "size_bytes": 2311903,
+      "retrieved_at": "2026-05-20T02:21:39.550795+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2012-01-01",
+        "enddate": "2012-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18946,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2013.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "a085ed3c31070169a9e91ec4986e96255b39b94286db75675b422fd37cd4b0ed",
+      "size_bytes": 2303438,
+      "retrieved_at": "2026-05-20T02:22:20.329046+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2013-01-01",
+        "enddate": "2013-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18877,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2014.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "6f6b98c7d54e0da7e26717581a8643a1e0d66e5502d7818647092fbed10231a1",
+      "size_bytes": 2276996,
+      "retrieved_at": "2026-05-20T02:23:02.858253+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2014-01-01",
+        "enddate": "2014-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18660,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2015.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "7318ef4a2e77945504feed04d366ecc3558006d4053fd411c2650ebb7adf9115",
+      "size_bytes": 2258333,
+      "retrieved_at": "2026-05-20T02:23:43.584779+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2015-01-01",
+        "enddate": "2015-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18507,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2016.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "c0ac010354f94b1c2a58d2570403f100f8215a5c922d74214295f15544e0ded6",
+      "size_bytes": 2281880,
+      "retrieved_at": "2026-05-20T02:24:23.571599+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2016-01-01",
+        "enddate": "2016-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18700,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2017.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "ebc670585dd31a94a919b944350ba79dab30feb2feb8ce8f7edd74369a3afb8c",
+      "size_bytes": 2296397,
+      "retrieved_at": "2026-05-20T02:25:02.708382+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2017-01-01",
+        "enddate": "2017-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18819,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2018.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "3a7a648d37e4669ddf51e2bbfd625c3df9fe0c5dcbbf54cd615ba409dc53c5b3",
+      "size_bytes": 2244196,
+      "retrieved_at": "2026-05-20T02:25:42.684479+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2018-01-01",
+        "enddate": "2018-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18391,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2019.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "9ef5c8c2915174c59067a6d42f2171fa28e6b6ec45a777b74683e828012a4a11",
+      "size_bytes": 2268214,
+      "retrieved_at": "2026-05-20T02:26:22.278213+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2019-01-01",
+        "enddate": "2019-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18588,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2020.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "1c3b4d2baeca99e4a9235f82cc1ab8dfee784fd7788c976b206a4c07035abf2d",
+      "size_bytes": 2277123,
+      "retrieved_at": "2026-05-20T02:27:03.971511+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2020-01-01",
+        "enddate": "2020-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18661,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2021.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "eadf887c400de1327743119c7134895bcfd9a73640a8e420c95d44865f581003",
+      "size_bytes": 2277834,
+      "retrieved_at": "2026-05-20T02:27:46.474541+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2021-01-01",
+        "enddate": "2021-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18667,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2022.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "6924f180beb88ea3dd658a8d5f1aa563a5bb36927d2facf5721e955ea4207dbe",
+      "size_bytes": 2311288,
+      "retrieved_at": "2026-05-20T02:28:29.521530+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2022-01-01",
+        "enddate": "2022-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18941,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2023.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "62c310326cd3e45d11c86fc85c772aaa5e0b939723fc68a76a1a1e73b1c9e0b2",
+      "size_bytes": 2298349,
+      "retrieved_at": "2026-05-20T02:29:13.151179+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2023-01-01",
+        "enddate": "2023-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18835,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2024.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "2fb0f91885cf4a01354e00809a920568c181ecffad981bae1cb290ac1a9fc85d",
+      "size_bytes": 2241130,
+      "retrieved_at": "2026-05-20T02:29:56.753759+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2024-01-01",
+        "enddate": "2024-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 18366,
+        "pagination_pages": 19
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2025.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "adec3bc6f9b53dc93f358eb56e608f1c93a6e35faf405f4cd78a7270c7bb1a9c",
+      "size_bytes": 2444043,
+      "retrieved_at": "2026-05-20T02:30:46.359289+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2025-01-01",
+        "enddate": "2025-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\texas_2026.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "b35344062598b234543113744ad84711fdd47473ec64562c51e0914cb8f09129",
+      "size_bytes": 960406,
+      "retrieved_at": "2026-05-20T02:30:59.726304+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:48",
+        "datatypeid": "TAVG",
+        "startdate": "2026-01-01",
+        "enddate": "2026-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 7859,
+        "pagination_pages": 8
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2010.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "d3cda18ed11bbdb47c4434246dc386c07cd1e4e956bad20df43544273c8e7cbe",
+      "size_bytes": 2440058,
+      "retrieved_at": "2026-05-20T02:31:43.262851+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2010-01-01",
+        "enddate": "2010-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2011.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "f2e7491e70120a8fd1620b5a3d7a98be80e19dc644256805742ed8250b0fefa1",
+      "size_bytes": 2439903,
+      "retrieved_at": "2026-05-20T02:32:23.918897+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2011-01-01",
+        "enddate": "2011-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2012.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "eb0eb0ae84d572010a0a64c323f2d99afdafe5e34f8b827a6c635752e2fcbdda",
+      "size_bytes": 2442293,
+      "retrieved_at": "2026-05-20T02:33:06.373351+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2012-01-01",
+        "enddate": "2012-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2013.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "c5b4bd5b91dda73cb828d6b1630069c694619791d43d320e3e89724211cf0b9c",
+      "size_bytes": 2439203,
+      "retrieved_at": "2026-05-20T02:33:47.095422+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2013-01-01",
+        "enddate": "2013-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2014.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "83b6c68017da606cbc8d4285924d63aa7f8d8d17396c2ec26e837daad3200c60",
+      "size_bytes": 2439467,
+      "retrieved_at": "2026-05-20T02:34:27.082308+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2014-01-01",
+        "enddate": "2014-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2015.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "2f6f7bf5b7c8d4fe4096bf50209dc522e65b1e94b1a1e03b1b057722b22d1f4e",
+      "size_bytes": 2440358,
+      "retrieved_at": "2026-05-20T02:35:08.178144+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2015-01-01",
+        "enddate": "2015-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2016.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "224e1bd142783817dda3f99c4779a6764debc608d86ce66b71c15250542ef14e",
+      "size_bytes": 2438087,
+      "retrieved_at": "2026-05-20T02:35:49.576461+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2016-01-01",
+        "enddate": "2016-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2017.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "cd50b0aa79fcb05100762729ee71a13453a7a898fefa60a5733440e3f97a6d0a",
+      "size_bytes": 2440015,
+      "retrieved_at": "2026-05-20T02:36:30.558737+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2017-01-01",
+        "enddate": "2017-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2018.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "0dba9bce04db8e7cd785dc59e1195dbc4213da080097040b5d3f92463fe6f579",
+      "size_bytes": 2439213,
+      "retrieved_at": "2026-05-20T02:37:11.121815+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2018-01-01",
+        "enddate": "2018-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2019.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "9bafb90e834dba18174e4715fe5ef0591deee14abf95771406f89a67d7449cb8",
+      "size_bytes": 2439602,
+      "retrieved_at": "2026-05-20T02:37:52.360352+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2019-01-01",
+        "enddate": "2019-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2020.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "4833a304619ba6ffaa767e3c4e9b6fa23c40b5b51e1d3f8f1ceb0b2464836783",
+      "size_bytes": 2441922,
+      "retrieved_at": "2026-05-20T02:38:34.257127+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2020-01-01",
+        "enddate": "2020-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2021.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "dc575eb1cdcb5e8a51ec41f88121b3e47ef52cab832b3cf403e374df75b83da2",
+      "size_bytes": 2439924,
+      "retrieved_at": "2026-05-20T02:39:17.340389+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2021-01-01",
+        "enddate": "2021-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2022.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "709ea9c8847655608d83d168ba3ffdb604b903bd4de98639fd330c28e6d871d7",
+      "size_bytes": 2440199,
+      "retrieved_at": "2026-05-20T02:39:57.496138+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2022-01-01",
+        "enddate": "2022-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2023.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "5b563c5aad442081e06797c1e1c2473b6a22ecb914ad7b8aba780122a36565f3",
+      "size_bytes": 2438499,
+      "retrieved_at": "2026-05-20T02:40:42.431721+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2023-01-01",
+        "enddate": "2023-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2024.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "4c9cf817979db36f6a52fb64c7c0535099969accfa078c41cc827087e3a6fbcf",
+      "size_bytes": 488265,
+      "retrieved_at": "2026-05-20T02:41:21.764394+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2024-01-01",
+        "enddate": "2024-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 4000,
+        "pagination_pages": 4
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2025.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "388c749c4ff5201d226e9430f761d110b16d3caf502d2e022432af827e0ca61c",
+      "size_bytes": 2441849,
+      "retrieved_at": "2026-05-20T02:42:00.733339+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2025-01-01",
+        "enddate": "2025-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alaska_2026.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "bb55bfca48c7308c06c00409d6819ffaa289f8589e01e627e87768db2db33af3",
+      "size_bytes": 2447055,
+      "retrieved_at": "2026-05-20T02:42:28.378856+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:02",
+        "datatypeid": "TAVG",
+        "startdate": "2026-01-01",
+        "enddate": "2026-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 20000,
+        "pagination_pages": 20
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2010.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "e5a05f47cbfdb7de4d3ece6c794491186fe7e3df24b2ddd1dcc3b5fa41f891da",
+      "size_bytes": 222628,
+      "retrieved_at": "2026-05-20T11:28:57.745073+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2010-01-01",
+        "enddate": "2010-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1824,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2011.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "36a5f977bc14a397cbcd9685330ddee5361a35215c1210960d6fe503fd685609",
+      "size_bytes": 222743,
+      "retrieved_at": "2026-05-20T11:29:03.799580+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2011-01-01",
+        "enddate": "2011-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1825,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2012.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "76f1d0bc788cd8237720fdad1efaeffe019fefeef8084e777ceaea85929a2fef",
+      "size_bytes": 219706,
+      "retrieved_at": "2026-05-20T11:29:09.629181+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2012-01-01",
+        "enddate": "2012-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1800,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2013.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "6ba12d63cce0578457d9223df729389576813bb4530711490efe810c2ed65218",
+      "size_bytes": 218592,
+      "retrieved_at": "2026-05-20T11:29:15.589362+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2013-01-01",
+        "enddate": "2013-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1791,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2014.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "7697ba1cbe0465e19510971379912a65519ea5f32416fc853ec1d261a5274e84",
+      "size_bytes": 218806,
+      "retrieved_at": "2026-05-20T11:29:21.523675+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2014-01-01",
+        "enddate": "2014-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1793,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2015.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "8b84995494242c9c8c90e3c30aedbd20bdb4b2411db1f3837a9e9bdf73cfc8e0",
+      "size_bytes": 222689,
+      "retrieved_at": "2026-05-20T11:29:27.344951+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2015-01-01",
+        "enddate": "2015-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1825,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2016.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "fc44896c4eec6e5132f997416bf1492b593a9f8b5e40bdb199b2500ee03ea1e2",
+      "size_bytes": 219206,
+      "retrieved_at": "2026-05-20T11:29:33.191514+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2016-01-01",
+        "enddate": "2016-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1796,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2017.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "3029aa4c1339a6f8990c802ac644b4bd145ca59690ed772365378316dba87a88",
+      "size_bytes": 222621,
+      "retrieved_at": "2026-05-20T11:29:38.998281+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2017-01-01",
+        "enddate": "2017-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1824,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2018.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "d7f07767df64a752a3e26f38f676fe44615d11f8fad509c9536e902b9d479b42",
+      "size_bytes": 207979,
+      "retrieved_at": "2026-05-20T11:29:44.757782+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2018-01-01",
+        "enddate": "2018-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1704,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2019.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "7158635bee6391218109129a6cd26a76f0e7bee44aa6203b1d1906ded7afbc11",
+      "size_bytes": 220775,
+      "retrieved_at": "2026-05-20T11:29:50.315207+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2019-01-01",
+        "enddate": "2019-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1809,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2020.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "05725156a8da3ed39bdc65176a18fb8689b2a80af4270556d2b81b0236fce39a",
+      "size_bytes": 223362,
+      "retrieved_at": "2026-05-20T11:29:55.730959+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2020-01-01",
+        "enddate": "2020-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1830,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2021.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "06ef5cd90e1f17ea5a027adedd9eff05d0968b5c5e4a301ebeb2d4a1c97f47e7",
+      "size_bytes": 220923,
+      "retrieved_at": "2026-05-20T11:30:01.569589+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2021-01-01",
+        "enddate": "2021-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1810,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2022.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "639f42204616a85217590408ae3cf30fb8165f4bcfebc380ca1527f2d8f9d463",
+      "size_bytes": 218698,
+      "retrieved_at": "2026-05-20T11:30:08.021038+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2022-01-01",
+        "enddate": "2022-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1792,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2023.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "52b6c2dc1fe4ebcfac274ee1a7a1bc5669024506a95120fa49c2328b2f40aa84",
+      "size_bytes": 194455,
+      "retrieved_at": "2026-05-20T11:30:12.458442+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2023-01-01",
+        "enddate": "2023-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1593,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2024.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "13ae4edcf4ad6977a9b4271dd64f73568784647206aa90a3832fc304c03681cf",
+      "size_bytes": 223365,
+      "retrieved_at": "2026-05-20T11:30:17.625022+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2024-01-01",
+        "enddate": "2024-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1830,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\new_york.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "b1260a64771eb9349ffcacfbfdb9253751107eef9f112daab179c495ad1ff209",
+      "size_bytes": 22653,
+      "retrieved_at": "2026-05-20T11:30:33.271235+00:00",
+      "params": {
+        "region": "new_york",
+        "geo": "US-NY",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2025.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "b059c95da6365be1329080cda0e54fc20b652c7b18063f1b009c0595c593c91a",
+      "size_bytes": 847323,
+      "retrieved_at": "2026-05-20T11:30:36.866618+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2025-01-01",
+        "enddate": "2025-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 6903,
+        "pagination_pages": 7
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_york_2026.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "e47f43244e22df953383ce678a1ae92cd0b75354216a330480f8ab0c692a4935",
+      "size_bytes": 369006,
+      "retrieved_at": "2026-05-20T11:30:42.750551+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:36",
+        "datatypeid": "TAVG",
+        "startdate": "2026-01-01",
+        "enddate": "2026-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 3006,
+        "pagination_pages": 4
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2010.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "404e8aaceb0449aa0564b8b47bbb021240f918a41c13ee49609342cd811069dc",
+      "size_bytes": 44518,
+      "retrieved_at": "2026-05-20T11:30:44.918295+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2010-01-01",
+        "enddate": "2010-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 364,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2011.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "7114b2d05262fe18c8e1b4733925433e75afa0e0b76699d8bd5e85464d16912c",
+      "size_bytes": 44640,
+      "retrieved_at": "2026-05-20T11:30:47.008114+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2011-01-01",
+        "enddate": "2011-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 365,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2012.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "e026e2d3398b05ea4e991e76cf82c53bc3cbf28d1860e5d49c2428b40f73ae0a",
+      "size_bytes": 44762,
+      "retrieved_at": "2026-05-20T11:30:49.186949+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2012-01-01",
+        "enddate": "2012-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 366,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2013.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "7aea95959394fd017d40b7d3a62e81866bb8791f6fb353af34eb64541e54d3b8",
+      "size_bytes": 44030,
+      "retrieved_at": "2026-05-20T11:30:51.137501+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2013-01-01",
+        "enddate": "2013-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 360,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2014.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "de920e019fd81e6bb37ee8b1129c357ff7bfce4b46767ac0502824b605cd4e7d",
+      "size_bytes": 44763,
+      "retrieved_at": "2026-05-20T11:30:53.128985+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2014-01-01",
+        "enddate": "2014-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 366,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2015.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "b930a0b462c526e86b40c02e91405fbd36d340d5024aef3fa804f509d0417228",
+      "size_bytes": 44639,
+      "retrieved_at": "2026-05-20T11:30:55.248718+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2015-01-01",
+        "enddate": "2015-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 365,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2016.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "6bc770ae1bcdd5e2cbfbd53f3cc3b8f4e7bddef877239b27ac3aadff9997a786",
+      "size_bytes": 43786,
+      "retrieved_at": "2026-05-20T11:30:57.446442+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2016-01-01",
+        "enddate": "2016-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 358,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2017.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "19126a9578260398f2842bb2f250fc1f3fdbbc9c9626d60b153aefd88b4f4418",
+      "size_bytes": 44640,
+      "retrieved_at": "2026-05-20T11:30:59.496808+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2017-01-01",
+        "enddate": "2017-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 365,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2018.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "84dcfb148c2b0111d90902cf4baa73c5c0ad893e1d610bb1c6157e595f42bbb3",
+      "size_bytes": 44640,
+      "retrieved_at": "2026-05-20T11:31:01.364390+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2018-01-01",
+        "enddate": "2018-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 365,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2019.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "9cdae28217597de8371701245120412d7f3d1cd30131bd721821300f004bb67e",
+      "size_bytes": 44640,
+      "retrieved_at": "2026-05-20T11:31:03.303854+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2019-01-01",
+        "enddate": "2019-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 365,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2020.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "9f95839465c370af17879a4aa48ef54c7297b5c2ad4bdd27c6113dacf45b40af",
+      "size_bytes": 44762,
+      "retrieved_at": "2026-05-20T11:31:05.215028+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2020-01-01",
+        "enddate": "2020-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 366,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2021.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "c66ad227f3a2d639d2dbe97f9ba9fe920ccb97bfeb85fd6347cf96ab69ad7d96",
+      "size_bytes": 44640,
+      "retrieved_at": "2026-05-20T11:31:07.306362+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2021-01-01",
+        "enddate": "2021-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 365,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2022.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "5d72812d15b57b0c678d1e83ca69a95a6b3114c8160c734c3c7a05363f5e0f4d",
+      "size_bytes": 44640,
+      "retrieved_at": "2026-05-20T11:31:09.314551+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2022-01-01",
+        "enddate": "2022-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 365,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2023.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "885e6d87a8c440801b0ee77666bc460f01f29ec5d4cccb5f9b886bb8e95ce0c5",
+      "size_bytes": 44518,
+      "retrieved_at": "2026-05-20T11:31:11.300671+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2023-01-01",
+        "enddate": "2023-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 364,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2024.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "6b59e0c41c70a2f609f989e0f2506630b282ec2583c3da2fe409669153c14a6b",
+      "size_bytes": 44762,
+      "retrieved_at": "2026-05-20T11:31:13.326802+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2024-01-01",
+        "enddate": "2024-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 366,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2025.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "86dc031765f293fdf7cd2f5f605e20c78fe8786a4fc145f2a89bcdffb90543c3",
+      "size_bytes": 412407,
+      "retrieved_at": "2026-05-20T11:31:20.939523+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2025-01-01",
+        "enddate": "2025-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 3355,
+        "pagination_pages": 4
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\new_jersey_2026.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "b95af53494d549643aa647656e5f5f6207f2dd40bb83c61cbc4680491c8a651a",
+      "size_bytes": 146948,
+      "retrieved_at": "2026-05-20T11:31:23.949109+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:34",
+        "datatypeid": "TAVG",
+        "startdate": "2026-01-01",
+        "enddate": "2026-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1195,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2010.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "d680ccd44df1cb2b881f22e56ecf608b494764cd591c8100b60c2ff44aafe62f",
+      "size_bytes": 75891,
+      "retrieved_at": "2026-05-20T11:31:26.454014+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2010-01-01",
+        "enddate": "2010-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 619,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2011.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "342fac8d4bc27f33c2707006eba13af831f9761eb4706691b77849c0ad840878",
+      "size_bytes": 44640,
+      "retrieved_at": "2026-05-20T11:31:28.672344+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2011-01-01",
+        "enddate": "2011-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 365,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2012.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "cc0049f65c316cc8ca81a122fa801700af789296ad925dee40f8da679ce0390a",
+      "size_bytes": 44762,
+      "retrieved_at": "2026-05-20T11:31:31.118172+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2012-01-01",
+        "enddate": "2012-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 366,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2013.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "5f0cd36369d828eafe9c4ffa8bd2c9c0bff03437253cb66e1bd3113656f1e714",
+      "size_bytes": 44640,
+      "retrieved_at": "2026-05-20T11:31:33.408769+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2013-01-01",
+        "enddate": "2013-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 365,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2014.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "6460737a70f516c34693a8d9b026aae75854bb5efdbf60c244c458ef8afa565c",
+      "size_bytes": 44640,
+      "retrieved_at": "2026-05-20T11:31:36.981037+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2014-01-01",
+        "enddate": "2014-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 365,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2015.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "96f5fc3063868a9f3370e8ecd135322f8ce86c9788d89d5d8aa26cd42fc48dc3",
+      "size_bytes": 44640,
+      "retrieved_at": "2026-05-20T11:31:39.222071+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2015-01-01",
+        "enddate": "2015-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 365,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2016.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "feed5b5118a9bcad6681cd2e4d23e15ff776c27ca9a23506760356cf9aed2e18",
+      "size_bytes": 44761,
+      "retrieved_at": "2026-05-20T11:31:41.912370+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2016-01-01",
+        "enddate": "2016-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 366,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2017.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "3dc540b792353f01f846581ccad6cf107d5e3620054ffa7836dcd7233f102d34",
+      "size_bytes": 43664,
+      "retrieved_at": "2026-05-20T11:31:44.181888+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2017-01-01",
+        "enddate": "2017-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 357,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2018.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "247e22f4c4ae956173767d561bc0c8372a4a5eda3be3a54c99e2483cf7f2b382",
+      "size_bytes": 17190,
+      "retrieved_at": "2026-05-20T11:31:46.608011+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2018-01-01",
+        "enddate": "2018-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 140,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2021.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "a4b912a219ed6e81e24a5861ae29039d0997c7d370e5cbcf624b263d664fdfd2",
+      "size_bytes": 42078,
+      "retrieved_at": "2026-05-20T11:31:53.111519+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2021-01-01",
+        "enddate": "2021-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 344,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2022.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "100d536b82c33e29f609cc8195a81271a24301a5ba132e7c5a99a67feaac41e3",
+      "size_bytes": 44152,
+      "retrieved_at": "2026-05-20T11:31:55.217707+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2022-01-01",
+        "enddate": "2022-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 361,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2023.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "88ac49595acf71c9660eec2eaea3b5432e5d666c79426a620b0b8a49532d8d31",
+      "size_bytes": 44517,
+      "retrieved_at": "2026-05-20T11:31:57.338636+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2023-01-01",
+        "enddate": "2023-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 364,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2024.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "e41ae94a0d61f1817a879a12a08a885c4d4f89325e96847191400672195e5a2a",
+      "size_bytes": 44762,
+      "retrieved_at": "2026-05-20T11:31:59.435378+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2024-01-01",
+        "enddate": "2024-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 366,
+        "pagination_pages": 1
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2025.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "03a5815c9cfe4679df2d6e773ab45ddae886daaa1897bd6a567fc4747119247d",
+      "size_bytes": 645981,
+      "retrieved_at": "2026-05-20T11:32:12.939130+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2025-01-01",
+        "enddate": "2025-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5254,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\massachusetts_2026.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "5e8ad6c4d551994053bf0922f9f3c9af700de4be69deb1a1fa9759aa34e7bbc7",
+      "size_bytes": 244455,
+      "retrieved_at": "2026-05-20T11:32:16.112082+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:25",
+        "datatypeid": "TAVG",
+        "startdate": "2026-01-01",
+        "enddate": "2026-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1988,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\new_jersey.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "79f64d73797f20f31293f74da94d666adc22e0611648a6993cc199c6f0596b41",
+      "size_bytes": 22653,
+      "retrieved_at": "2026-05-20T11:32:18.381813+00:00",
+      "params": {
+        "region": "new_jersey",
+        "geo": "US-NJ",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2010.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "f65c9a18117717c3906f073003ccac1ab6309d0dc66d3d5ea4a383beb63a8f86",
+      "size_bytes": 298280,
+      "retrieved_at": "2026-05-20T11:32:23.634930+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2010-01-01",
+        "enddate": "2010-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2444,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2011.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "4b07a63ee5d8dca48481d4c1ae28cc069c3e7569e1521674e4a92e180301194c",
+      "size_bytes": 266804,
+      "retrieved_at": "2026-05-20T11:32:30.947534+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2011-01-01",
+        "enddate": "2011-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2186,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2012.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "b520df99c25aed78d9bde1dbbf575e176a5da9f9d6b4f04b8fbddaeef5f55e77",
+      "size_bytes": 267780,
+      "retrieved_at": "2026-05-20T11:32:38.543194+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2012-01-01",
+        "enddate": "2012-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2194,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2013.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "0ec445a11fdaccb51390237c77c82a73438916415e3699220e547d4a088d0f78",
+      "size_bytes": 233742,
+      "retrieved_at": "2026-05-20T11:32:43.422064+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2013-01-01",
+        "enddate": "2013-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1915,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2014.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "31482e9bbf8129ad9b2ffb91d54eb42bd0de6c3bfd4275cbe6d087746e45c80a",
+      "size_bytes": 267292,
+      "retrieved_at": "2026-05-20T11:32:50.509049+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2014-01-01",
+        "enddate": "2014-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2190,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2015.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "f31b319565cb0f6018a7169b33e5f3cd1add7c9cda9bd88cb924f7dbe4927089",
+      "size_bytes": 305356,
+      "retrieved_at": "2026-05-20T11:32:57.222999+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2015-01-01",
+        "enddate": "2015-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2502,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2016.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "53f9dba26fe84e0e567e65273ef498c5282de03b2c3869b1634278481cf1c418",
+      "size_bytes": 293278,
+      "retrieved_at": "2026-05-20T11:33:04.143323+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2016-01-01",
+        "enddate": "2016-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2403,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2017.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "183490c59dd722e66a3226b5953be0bbe58a0880113d572bdad7a790f0ce171d",
+      "size_bytes": 310602,
+      "retrieved_at": "2026-05-20T11:33:10.825411+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2017-01-01",
+        "enddate": "2017-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2545,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2018.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "1c9783268b4418128d034a7846df27c9ebcf44a40c98b60232c30829fa9ef9ef",
+      "size_bytes": 311822,
+      "retrieved_at": "2026-05-20T11:33:17.435634+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2018-01-01",
+        "enddate": "2018-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2555,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2019.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "e438a914ae80cb9b233894bb53aeac8c1c117eeb2b1f5ff2045ae4a49b5f1fa4",
+      "size_bytes": 311822,
+      "retrieved_at": "2026-05-20T11:33:24.578140+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2019-01-01",
+        "enddate": "2019-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2555,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2020.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "7554f3488436aa3b02a64bd647e155ebed097a142b141b3f33026b928b7a8bd6",
+      "size_bytes": 312676,
+      "retrieved_at": "2026-05-20T11:33:32.429318+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2020-01-01",
+        "enddate": "2020-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2562,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2021.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "cb1ba7546e2ee718fef5bacd8bb00f21783035db45376de4937f26d3e6b7edfe",
+      "size_bytes": 311822,
+      "retrieved_at": "2026-05-20T11:33:39.457572+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2021-01-01",
+        "enddate": "2021-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2555,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2022.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "3b523ab7cf417c6fd0bae29235cff43e36cd379c5558dbb459dd0392a6f001fe",
+      "size_bytes": 310478,
+      "retrieved_at": "2026-05-20T11:33:45.855553+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2022-01-01",
+        "enddate": "2022-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2544,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2023.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "345ac259bd65328982c616df0ebd3d5cc9587609ce7a29b78a6ebd304eb0d413",
+      "size_bytes": 310968,
+      "retrieved_at": "2026-05-20T11:33:53.199597+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2023-01-01",
+        "enddate": "2023-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2548,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2024.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "3c819d6e4990c126558e3b9ca2c33a5384d4e8c00ef2fc7d56b1aaffde29b72e",
+      "size_bytes": 312188,
+      "retrieved_at": "2026-05-20T11:33:59.634672+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2024-01-01",
+        "enddate": "2024-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2558,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\massachusetts.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "9c37a82ae7de5749ed3181544328ea3c5f7ed60108521bf276bff90bcf6de742",
+      "size_bytes": 22653,
+      "retrieved_at": "2026-05-20T11:34:03.917618+00:00",
+      "params": {
+        "region": "massachusetts",
+        "geo": "US-MA",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2025.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "d6e2824851e2e20904693644bf4ef218e4a6d13a4c52d414cf52f8bb619cc9f9",
+      "size_bytes": 758209,
+      "retrieved_at": "2026-05-20T11:34:13.472161+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2025-01-01",
+        "enddate": "2025-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 6183,
+        "pagination_pages": 7
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\alabama_2026.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "ae0e4b06d2b9c0537976e1ea972f78819809e14d7012ab8bd2b53da3cf576c75",
+      "size_bytes": 237541,
+      "retrieved_at": "2026-05-20T11:34:16.113434+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:01",
+        "datatypeid": "TAVG",
+        "startdate": "2026-01-01",
+        "enddate": "2026-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 1937,
+        "pagination_pages": 2
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2010.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "e82f9e406316276ef6e85a82a7b5c46b2b0c0d85a446af57db3958c1fe5061f0",
+      "size_bytes": 353424,
+      "retrieved_at": "2026-05-20T11:34:22.482222+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2010-01-01",
+        "enddate": "2010-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2896,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2011.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "ca226b7ef6827b8791e0579672b82a81094f9bb034d10e85be6980a67335188a",
+      "size_bytes": 351106,
+      "retrieved_at": "2026-05-20T11:34:28.433736+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2011-01-01",
+        "enddate": "2011-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2877,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2012.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "80ecf8d203e77bbec53d6cac7503e5db543c1edbc5e23fb428877a57dac7bd25",
+      "size_bytes": 357084,
+      "retrieved_at": "2026-05-20T11:34:34.528713+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2012-01-01",
+        "enddate": "2012-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2926,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2013.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "d386937d20e8300b929eb7c145b84210090c59dd5f6ac7e8ce6309b5a398b80c",
+      "size_bytes": 353912,
+      "retrieved_at": "2026-05-20T11:34:40.700783+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2013-01-01",
+        "enddate": "2013-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2900,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2014.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "cdd9d36696a38d828cf811f0a8945d11000d62c93ba8b7846f0b3c507dbdf823",
+      "size_bytes": 352448,
+      "retrieved_at": "2026-05-20T11:34:46.739921+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2014-01-01",
+        "enddate": "2014-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2888,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2015.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "3bf1d02e6b4627982ea581f67955e2f3bca6f3a937ae8a2ada1dab2249938da3",
+      "size_bytes": 349764,
+      "retrieved_at": "2026-05-20T11:34:52.562797+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2015-01-01",
+        "enddate": "2015-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2866,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2016.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "87b4bd5b2cbbe0bf6cb2613899a683026a3adb73915d54cc23d5e61024bd9f0c",
+      "size_bytes": 354278,
+      "retrieved_at": "2026-05-20T11:34:58.511715+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2016-01-01",
+        "enddate": "2016-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2903,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2017.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "dd5698ea3369b4aded1dab68306d55f1aea84fd5622740988c3284b982a88e36",
+      "size_bytes": 355742,
+      "retrieved_at": "2026-05-20T11:35:04.581467+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2017-01-01",
+        "enddate": "2017-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2915,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2018.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "eb72f597699bca3a212490c5c345a0640d045e4a08c4bc2fc24645ce020d0438",
+      "size_bytes": 355010,
+      "retrieved_at": "2026-05-20T11:35:10.645655+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2018-01-01",
+        "enddate": "2018-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2909,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2019.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "cedece4b7460181130c55dc0c84ac71d457ca0c0bb4a0dd4688b6ba85a2adf05",
+      "size_bytes": 355864,
+      "retrieved_at": "2026-05-20T11:35:16.765237+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2019-01-01",
+        "enddate": "2019-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2916,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2020.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "6fe594ed4c8a7b24532a24903ac76513cbdc7bad9dba64367a4d43770e15ed38",
+      "size_bytes": 338662,
+      "retrieved_at": "2026-05-20T11:35:22.713155+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2020-01-01",
+        "enddate": "2020-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2775,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2021.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "c3547f33fcbca88e1a6d1274383934a7e1482e309bdbb4ed0610e96a07697176",
+      "size_bytes": 311334,
+      "retrieved_at": "2026-05-20T11:35:29.806828+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2021-01-01",
+        "enddate": "2021-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2551,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2022.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "7715d64ba6fc0205183617e5d612b3214893312cd2b6b3f2fb49a35b0ce3c415",
+      "size_bytes": 352082,
+      "retrieved_at": "2026-05-20T11:35:35.874342+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2022-01-01",
+        "enddate": "2022-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2885,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2023.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "53ca8d0df85e6c71f9b7bf0864589f7ae19ef3675a5754c37b20f22e3ef6daad",
+      "size_bytes": 355376,
+      "retrieved_at": "2026-05-20T11:35:42.133606+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2023-01-01",
+        "enddate": "2023-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2912,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2024.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "120e0e229a1fd0ab1e3b34febeeff82c4895e175afff0eafed9534629184555c",
+      "size_bytes": 356718,
+      "retrieved_at": "2026-05-20T11:35:48.388417+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2024-01-01",
+        "enddate": "2024-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2923,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\alabama.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "c85b38bc6bc106a83149e66d408b2a0ce9efa3e23dbe6d9c9645bf5cd49ec564",
+      "size_bytes": 22652,
+      "retrieved_at": "2026-05-20T11:35:49.014257+00:00",
+      "params": {
+        "region": "alabama",
+        "geo": "US-AL",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2025.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "9cd68f91a58d726ab65ef2b1d141182cc2d2bad7c17e08d32d30c734241cdc59",
+      "size_bytes": 682919,
+      "retrieved_at": "2026-05-20T11:35:59.815648+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2025-01-01",
+        "enddate": "2025-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 5575,
+        "pagination_pages": 6
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\louisiana_2026.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "add2879d2fbb6733c200d27d97aaee7f70c6df8b2d32f672a296b7a8b98090c8",
+      "size_bytes": 257816,
+      "retrieved_at": "2026-05-20T11:36:03.791417+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:22",
+        "datatypeid": "TAVG",
+        "startdate": "2026-01-01",
+        "enddate": "2026-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 2104,
+        "pagination_pages": 3
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\louisiana.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "f804f5d3b3ad34c02047a947fba8f55e7f5b23a719254e1769210406a12400cc",
+      "size_bytes": 22653,
+      "retrieved_at": "2026-05-20T11:37:33.405413+00:00",
+      "params": {
+        "region": "louisiana",
+        "geo": "US-LA",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2010.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "f9423b0e2591568641d8e4a9602b7f79e9e5fc50e208467c9c38a606c6bc6f8a",
+      "size_bytes": 8889421,
+      "retrieved_at": "2026-05-20T11:38:47.723644+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2010-01-01",
+        "enddate": "2010-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 72865,
+        "pagination_pages": 73
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\oregon.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "85992ec8d1e3f7e1bfb180e526754b7f9af92c05f6c223e5fbd7a6be2fd274d9",
+      "size_bytes": 22655,
+      "retrieved_at": "2026-05-20T11:39:17.289153+00:00",
+      "params": {
+        "region": "oregon",
+        "geo": "US-OR",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\au_new_south_wales.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "510af9ddbaa63a1df3adc5e08e5190bb5d6e6ed91df3dcaa2ab578b79416b754",
+      "size_bytes": 22653,
+      "retrieved_at": "2026-05-20T11:41:01.715260+00:00",
+      "params": {
+        "region": "au_new_south_wales",
+        "geo": "AU-NSW",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2011.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "bc9d2c81aaa40559d5c2e9a69c78e02d2d6d76c33eee89a75d0f0293af160a99",
+      "size_bytes": 8814467,
+      "retrieved_at": "2026-05-20T11:41:21.535981+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2011-01-01",
+        "enddate": "2011-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 72249,
+        "pagination_pages": 73
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\au_western_australia.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "fa751fbff150160420f5814dda0490f28cb03b3df659c57566ec9ce40eebd6c1",
+      "size_bytes": 22650,
+      "retrieved_at": "2026-05-20T11:42:46.589065+00:00",
+      "params": {
+        "region": "au_western_australia",
+        "geo": "AU-WA",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2012.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "d2fd12ffea7e93a19924b261ed210d83cda1d04d66f959e3caddbb76d6d027eb",
+      "size_bytes": 8898796,
+      "retrieved_at": "2026-05-20T11:43:54.021807+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2012-01-01",
+        "enddate": "2012-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 72939,
+        "pagination_pages": 73
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\au_queensland.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "d6983bfee4d7cd697efd6354fb0f2b7bc8e3b892f7fa12e971da85997a76ba98",
+      "size_bytes": 22654,
+      "retrieved_at": "2026-05-20T11:44:30.192533+00:00",
+      "params": {
+        "region": "au_queensland",
+        "geo": "AU-QLD",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\au_south_australia.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "f711e99b3f6593ff63cef37e402e0d44b4a082a6199968455fc6e236a03d0bff",
+      "size_bytes": 22644,
+      "retrieved_at": "2026-05-20T11:46:13.081270+00:00",
+      "params": {
+        "region": "au_south_australia",
+        "geo": "AU-SA",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2013.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "d22d2e91d4b6ad29703e644435a206e1e57f0f3c38fa86ebbdf01ab6472fb8d2",
+      "size_bytes": 8712884,
+      "retrieved_at": "2026-05-20T11:46:23.308163+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2013-01-01",
+        "enddate": "2013-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 71420,
+        "pagination_pages": 72
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\au_victoria.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "2a01195438aab87bce1b21d14e829a2fccb386c4ec4d020396e6364de3298da1",
+      "size_bytes": 22653,
+      "retrieved_at": "2026-05-20T11:48:19.813539+00:00",
+      "params": {
+        "region": "au_victoria",
+        "geo": "AU-VIC",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2014.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "cfe34ef394fb98bb1e03121b86e3a915a4ff0e7749a8918ea5bd510cdc1d1667",
+      "size_bytes": 8762771,
+      "retrieved_at": "2026-05-20T11:48:55.670015+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2014-01-01",
+        "enddate": "2014-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 71827,
+        "pagination_pages": 72
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\au_tasmania.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "79254e3c4a35a21c8126f4e8880319f149d8d83481168e3f7898c04634d6972a",
+      "size_bytes": 21181,
+      "retrieved_at": "2026-05-20T11:50:01.366419+00:00",
+      "params": {
+        "region": "au_tasmania",
+        "geo": "AU-TAS",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 816,
+        "n_year_chunks": 16
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\au_northern_territory.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "910567ff11dcbbe5e7a0499e0f0183b7e989dfd1203f8aabe23a9bb34d46fc6a",
+      "size_bytes": 15514,
+      "retrieved_at": "2026-05-20T11:51:24.130625+00:00",
+      "params": {
+        "region": "au_northern_territory",
+        "geo": "AU-NT",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 604,
+        "n_year_chunks": 12
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2015.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "165cda7f792e5903ffbfb0049b156076ece5d6f861933b4fe873f1c174015a32",
+      "size_bytes": 8853907,
+      "retrieved_at": "2026-05-20T11:51:34.440287+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2015-01-01",
+        "enddate": "2015-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 72573,
+        "pagination_pages": 73
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\za_western_cape.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "e94b15acc57bc60c6885848154bde84090d9d430c77749572ee34ef346607b93",
+      "size_bytes": 22597,
+      "retrieved_at": "2026-05-20T11:53:10.875221+00:00",
+      "params": {
+        "region": "za_western_cape",
+        "geo": "ZA-WC",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2016.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "6150cfed6a2bdca7b1a6f98252ba3e7e1987a64f91191278a96760eb76026ea3",
+      "size_bytes": 8847294,
+      "retrieved_at": "2026-05-20T11:54:14.230171+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2016-01-01",
+        "enddate": "2016-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 72520,
+        "pagination_pages": 73
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\za_eastern_cape.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "a7734f860190d747860c177c61674223db4a8f3b33bbb0a10ef9441358c1e007",
+      "size_bytes": 19615,
+      "retrieved_at": "2026-05-20T11:54:49.016219+00:00",
+      "params": {
+        "region": "za_eastern_cape",
+        "geo": "ZA-EC",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 763,
+        "n_year_chunks": 15
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2017.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "bbc7e52ce48d703b0b9ea23b3826e8c5a32dc014bed8461cedba9f6d3afa3223",
+      "size_bytes": 8702764,
+      "retrieved_at": "2026-05-20T11:56:52.307278+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2017-01-01",
+        "enddate": "2017-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 71336,
+        "pagination_pages": 72
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\za_kwazulu_natal.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "a714440b479c819b5703091887b51e0b694b63818098fae6d9c8462b2bdf5bbe",
+      "size_bytes": 22563,
+      "retrieved_at": "2026-05-20T11:57:22.100217+00:00",
+      "params": {
+        "region": "za_kwazulu_natal",
+        "geo": "ZA-NL",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2018.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "21dbc02428f52983018c0c4b189cab600a0f4bb2225d886f66bb3c5d2fdf6ffb",
+      "size_bytes": 8697880,
+      "retrieved_at": "2026-05-20T11:59:25.886032+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2018-01-01",
+        "enddate": "2018-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 71294,
+        "pagination_pages": 72
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends\\nz.csv",
+      "source_url": "https://trends.google.com (pytrends, yearly chunks)",
+      "sha256": "3b128ac5060ad6ff4aa609f83756e76d76dbf26882914c320a84b93977081b3c",
+      "size_bytes": 22652,
+      "retrieved_at": "2026-05-20T12:00:32.957224+00:00",
+      "params": {
+        "region": "nz",
+        "geo": "NZ",
+        "kw_list": [
+          "ice cream"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "n_year_chunks": 17
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2019.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "8c1ff05ca6aa26ed3135b5f48ce07ab550136eb206faec9d137590c266bde8c7",
+      "size_bytes": 8690342,
+      "retrieved_at": "2026-05-20T12:04:42.411906+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2019-01-01",
+        "enddate": "2019-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 71232,
+        "pagination_pages": 72
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2020.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "cc23c8eda62362c733845635ebcd784c294f56ecfb89cd0b5616e78794e19731",
+      "size_bytes": 8831559,
+      "retrieved_at": "2026-05-20T12:08:16.026894+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2020-01-01",
+        "enddate": "2020-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 72389,
+        "pagination_pages": 73
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2021.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "fb4dd9e388abc42f1f3b202d8e6428c06720d3363ca77415a5df199cc15d8b63",
+      "size_bytes": 8703546,
+      "retrieved_at": "2026-05-20T12:11:05.072102+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2021-01-01",
+        "enddate": "2021-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 71340,
+        "pagination_pages": 72
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2022.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "47974dd6394bb65ada48fa0c891ccc16ef69bb4ec160d6c34394bf9775ebeab7",
+      "size_bytes": 8737817,
+      "retrieved_at": "2026-05-20T12:13:45.161201+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2022-01-01",
+        "enddate": "2022-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 71623,
+        "pagination_pages": 72
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2023.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "0d3f96b93dd27918848d414fefd4f6e3647b03215db25cea272cac19b1514fc8",
+      "size_bytes": 8731501,
+      "retrieved_at": "2026-05-20T12:16:21.721828+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2023-01-01",
+        "enddate": "2023-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 71570,
+        "pagination_pages": 72
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2024.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "3c3831bdb4d6b94727fe2c97f0c753ce607c00962ae44483c8e58f5080a1836b",
+      "size_bytes": 8753694,
+      "retrieved_at": "2026-05-20T12:18:56.170114+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2024-01-01",
+        "enddate": "2024-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 71752,
+        "pagination_pages": 72
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2025.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "6cb5aa609dc96495b034dc6a1af57107a7b1e232a415dacc023445d09be543ff",
+      "size_bytes": 8866974,
+      "retrieved_at": "2026-05-20T12:21:31.002992+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2025-01-01",
+        "enddate": "2025-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 72670,
+        "pagination_pages": 73
+      }
+    },
+    {
+      "local_path": "data\\raw\\noaa\\oregon_2026.json",
+      "source_url": "https://www.ncei.noaa.gov/cdo-web/api/v2/data",
+      "sha256": "9953cd86807df05f0575eba1ba53a61f3289b79c4dce4ac7d44726d1119462c7",
+      "size_bytes": 3333514,
+      "retrieved_at": "2026-05-20T12:22:09.652789+00:00",
+      "params": {
+        "datasetid": "GHCND",
+        "locationid": "FIPS:41",
+        "datatypeid": "TAVG",
+        "startdate": "2026-01-01",
+        "enddate": "2026-12-31",
+        "units": "standard",
+        "limit": 1000
+      },
+      "metadata": {
+        "http_status": 200,
+        "n_records": 27318,
+        "pagination_pages": 28
+      }
+    },
+    {
+      "local_path": "data\\raw\\fluview\\nat.json",
+      "source_url": "https://api.delphi.cmu.edu/epidata/fluview/",
+      "sha256": "8483f37c963f9377ac17c64c5d9d895e02e20f3980e16363022a77cae8241d0c",
+      "size_bytes": 242077,
+      "retrieved_at": "2026-05-23T17:52:07.185530+00:00",
+      "params": {
+        "regions": "nat",
+        "epiweeks": "201001-202452"
+      },
+      "metadata": {
+        "n_weeks": 782,
+        "probe": "7_influenza_antiphase",
+        "endpoint": "delphi_epidata_fluview"
+      }
+    },
+    {
+      "local_path": "data\\raw\\fluview\\hhs4.json",
+      "source_url": "https://api.delphi.cmu.edu/epidata/fluview/",
+      "sha256": "cf8766755a34b0cb3cdac91654a31292610510a0ad146ae72a839399f1481248",
+      "size_bytes": 238478,
+      "retrieved_at": "2026-05-23T17:52:08.294316+00:00",
+      "params": {
+        "regions": "hhs4",
+        "epiweeks": "201001-202452"
+      },
+      "metadata": {
+        "n_weeks": 782,
+        "probe": "7_influenza_antiphase",
+        "endpoint": "delphi_epidata_fluview"
+      }
+    },
+    {
+      "local_path": "data\\raw\\wiki_pageviews\\Ice_cream.json",
+      "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Ice_cream/daily/20150701/20241231",
+      "sha256": "b6e40775e6e9b101363ddf59cc4417c207aed1b88d8d89f45cc9f6fbdffac4bd",
+      "size_bytes": 576363,
+      "retrieved_at": "2026-05-23T17:52:09.223771+00:00",
+      "params": {
+        "article": "Ice_cream",
+        "start": "20150701",
+        "end": "20241231"
+      },
+      "metadata": {
+        "n_days": 3472,
+        "probe": "trends_source_robustness",
+        "endpoint": "wikimedia_pageviews_rest"
+      }
+    },
+    {
+      "local_path": "data\\raw\\wiki_pageviews\\Ice_cream_cone.json",
+      "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Ice_cream_cone/daily/20150701/20241231",
+      "sha256": "387d3d55ca1b45016281ae266ab9423b4ca930f27cf2842bc65c0eabe8b57ffc",
+      "size_bytes": 590267,
+      "retrieved_at": "2026-05-23T17:52:10.573268+00:00",
+      "params": {
+        "article": "Ice_cream_cone",
+        "start": "20150701",
+        "end": "20241231"
+      },
+      "metadata": {
+        "n_days": 3472,
+        "probe": "trends_source_robustness",
+        "endpoint": "wikimedia_pageviews_rest"
+      }
+    },
+    {
+      "local_path": "data\\raw\\nchs_mcod\\mort2010us.zip",
+      "source_url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2010us.zip",
+      "sha256": "f11baba4d38c82347b37fb90d931a0f94c4a3a292b67674f2b4b013ffca56d48",
+      "size_bytes": 92337944,
+      "retrieved_at": "2026-05-23T17:52:25.514262+00:00",
+      "params": {
+        "year": 2010,
+        "dataset": "MCOD_PUF"
+      },
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/x-zip-compressed",
+        "probe_uses": [
+          "2_drowning_W65_W74",
+          "3_boating_V90_V94",
+          "5_heatstroke_X30",
+          "6_sunburn_L55"
+        ]
+      }
+    },
+    {
+      "local_path": "data\\raw\\nchs_mcod\\mort2011us.zip",
+      "source_url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2011us.zip",
+      "sha256": "726f93d12c086abe662cf57b1896fa941da9ffe0a54a6058b057fc0f6da64ba2",
+      "size_bytes": 94767854,
+      "retrieved_at": "2026-05-23T17:52:38.833653+00:00",
+      "params": {
+        "year": 2011,
+        "dataset": "MCOD_PUF"
+      },
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/x-zip-compressed",
+        "probe_uses": [
+          "2_drowning_W65_W74",
+          "3_boating_V90_V94",
+          "5_heatstroke_X30",
+          "6_sunburn_L55"
+        ]
+      }
+    },
+    {
+      "local_path": "data\\raw\\nchs_mcod\\mort2012us.zip",
+      "source_url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2012us.zip",
+      "sha256": "70c91e78b6ab89b2847e6fd7cb13e0031296b8ccb35c75882340be4606fe7ab4",
+      "size_bytes": 96239457,
+      "retrieved_at": "2026-05-23T17:52:56.752946+00:00",
+      "params": {
+        "year": 2012,
+        "dataset": "MCOD_PUF"
+      },
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/x-zip-compressed",
+        "probe_uses": [
+          "2_drowning_W65_W74",
+          "3_boating_V90_V94",
+          "5_heatstroke_X30",
+          "6_sunburn_L55"
+        ]
+      }
+    },
+    {
+      "local_path": "data\\raw\\nchs_mcod\\mort2013us.zip",
+      "source_url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2013us.zip",
+      "sha256": "7683a57119db0088bfc78cfa5c2fbc22748762b830b1283e341acac9af7763e6",
+      "size_bytes": 98923360,
+      "retrieved_at": "2026-05-23T17:53:12.724040+00:00",
+      "params": {
+        "year": 2013,
+        "dataset": "MCOD_PUF"
+      },
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/x-zip-compressed",
+        "probe_uses": [
+          "2_drowning_W65_W74",
+          "3_boating_V90_V94",
+          "5_heatstroke_X30",
+          "6_sunburn_L55"
+        ]
+      }
+    },
+    {
+      "local_path": "data\\raw\\nchs_mcod\\mort2014us.zip",
+      "source_url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2014us.zip",
+      "sha256": "44fb969d47cd0ed1d406eceea8f5edf0f85e70ecd5a0a7cf239ed3351d219e5a",
+      "size_bytes": 87752796,
+      "retrieved_at": "2026-05-23T17:53:25.155154+00:00",
+      "params": {
+        "year": 2014,
+        "dataset": "MCOD_PUF"
+      },
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/x-zip-compressed",
+        "probe_uses": [
+          "2_drowning_W65_W74",
+          "3_boating_V90_V94",
+          "5_heatstroke_X30",
+          "6_sunburn_L55"
+        ]
+      }
+    },
+    {
+      "local_path": "data\\raw\\nchs_mcod\\mort2015us.zip",
+      "source_url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2015us.zip",
+      "sha256": "a301004c0a233a0f38191a8dc4eeda43c29144d9d3fde80fbb35a6a709cf1351",
+      "size_bytes": 91443362,
+      "retrieved_at": "2026-05-23T17:53:39.298282+00:00",
+      "params": {
+        "year": 2015,
+        "dataset": "MCOD_PUF"
+      },
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/x-zip-compressed",
+        "probe_uses": [
+          "2_drowning_W65_W74",
+          "3_boating_V90_V94",
+          "5_heatstroke_X30",
+          "6_sunburn_L55"
+        ]
+      }
+    },
+    {
+      "local_path": "data\\raw\\nchs_mcod\\mort2016us.zip",
+      "source_url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2016us.zip",
+      "sha256": "e7c26f96cc798269a4230c54ec31115010e8a40bd5bce54150dc355e98af9708",
+      "size_bytes": 107158313,
+      "retrieved_at": "2026-05-23T17:53:57.493521+00:00",
+      "params": {
+        "year": 2016,
+        "dataset": "MCOD_PUF"
+      },
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/x-zip-compressed",
+        "probe_uses": [
+          "2_drowning_W65_W74",
+          "3_boating_V90_V94",
+          "5_heatstroke_X30",
+          "6_sunburn_L55"
+        ]
+      }
+    },
+    {
+      "local_path": "data\\raw\\nchs_mcod\\mort2017us.zip",
+      "source_url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2017us.zip",
+      "sha256": "be7b334c041e03d5dbd370d37a9cfc4c2eea351d77c660428a10959094d4b5d7",
+      "size_bytes": 110893189,
+      "retrieved_at": "2026-05-23T17:54:12.080351+00:00",
+      "params": {
+        "year": 2017,
+        "dataset": "MCOD_PUF"
+      },
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/x-zip-compressed",
+        "probe_uses": [
+          "2_drowning_W65_W74",
+          "3_boating_V90_V94",
+          "5_heatstroke_X30",
+          "6_sunburn_L55"
+        ]
+      }
+    },
+    {
+      "local_path": "data\\raw\\nchs_mcod\\mort2018us.zip",
+      "source_url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2018us.zip",
+      "sha256": "4e2f1ec5ed3c250467f2ef4262313adc9e876c3ed832e7b3eea2fcb0b1b0b810",
+      "size_bytes": 101992072,
+      "retrieved_at": "2026-05-23T17:54:26.889957+00:00",
+      "params": {
+        "year": 2018,
+        "dataset": "MCOD_PUF"
+      },
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/x-zip-compressed",
+        "probe_uses": [
+          "2_drowning_W65_W74",
+          "3_boating_V90_V94",
+          "5_heatstroke_X30",
+          "6_sunburn_L55"
+        ]
+      }
+    },
+    {
+      "local_path": "data\\raw\\nchs_mcod\\mort2019us.zip",
+      "source_url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2019us.zip",
+      "sha256": "203c44fda33494aea3428da647b95f1d799f681aeaf2640cf88ed82ddbacfe7c",
+      "size_bytes": 103305318,
+      "retrieved_at": "2026-05-23T17:54:44.168806+00:00",
+      "params": {
+        "year": 2019,
+        "dataset": "MCOD_PUF"
+      },
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/x-zip-compressed",
+        "probe_uses": [
+          "2_drowning_W65_W74",
+          "3_boating_V90_V94",
+          "5_heatstroke_X30",
+          "6_sunburn_L55"
+        ]
+      }
+    },
+    {
+      "local_path": "data\\raw\\nchs_mcod\\mort2020us.zip",
+      "source_url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2020us.zip",
+      "sha256": "e9b0e551e6e5e47acd36f2df7ccbf686ae22db9e3d3aa03a0009dd5998d21bf4",
+      "size_bytes": 158655586,
+      "retrieved_at": "2026-05-23T17:55:05.881841+00:00",
+      "params": {
+        "year": 2020,
+        "dataset": "MCOD_PUF"
+      },
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/x-zip-compressed",
+        "probe_uses": [
+          "2_drowning_W65_W74",
+          "3_boating_V90_V94",
+          "5_heatstroke_X30",
+          "6_sunburn_L55"
+        ]
+      }
+    },
+    {
+      "local_path": "data\\raw\\nchs_mcod\\mort2021us.zip",
+      "source_url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2021us.zip",
+      "sha256": "4666c46c615ef0926908f2f60593cec85faaea962bb1bc3030bbd211fded6550",
+      "size_bytes": 164630586,
+      "retrieved_at": "2026-05-23T17:55:32.509268+00:00",
+      "params": {
+        "year": 2021,
+        "dataset": "MCOD_PUF"
+      },
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/x-zip-compressed",
+        "probe_uses": [
+          "2_drowning_W65_W74",
+          "3_boating_V90_V94",
+          "5_heatstroke_X30",
+          "6_sunburn_L55"
+        ]
+      }
+    },
+    {
+      "local_path": "data\\raw\\nchs_mcod\\mort2022us.zip",
+      "source_url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2022us.zip",
+      "sha256": "ed56fc2403746dcdff19e3d5e61ea43fa23ffb92c16de26f0d1e2fb5a8cea4d2",
+      "size_bytes": 165604319,
+      "retrieved_at": "2026-05-23T17:56:00.471457+00:00",
+      "params": {
+        "year": 2022,
+        "dataset": "MCOD_PUF"
+      },
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/x-zip-compressed",
+        "probe_uses": [
+          "2_drowning_W65_W74",
+          "3_boating_V90_V94",
+          "5_heatstroke_X30",
+          "6_sunburn_L55"
+        ]
+      }
+    },
+    {
+      "local_path": "data\\raw\\nchs_mcod\\mort2023us.zip",
+      "source_url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/mortality/mort2023us.zip",
+      "sha256": "d181d0e12fea6b2f7f3138f0426f829b890d6dc8d6626ff37a032ffc87fc932d",
+      "size_bytes": 156822442,
+      "retrieved_at": "2026-05-23T17:56:27.003262+00:00",
+      "params": {
+        "year": 2023,
+        "dataset": "MCOD_PUF"
+      },
+      "metadata": {
+        "http_status": 200,
+        "content_type": "application/x-zip-compressed",
+        "probe_uses": [
+          "2_drowning_W65_W74",
+          "3_boating_V90_V94",
+          "5_heatstroke_X30",
+          "6_sunburn_L55"
+        ]
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends_ski\\us_national.csv",
+      "source_url": "https://trends.google.com (pytrends, ski keyword)",
+      "sha256": "17c86257b3f1542924fcc533115282d127ceb703ca76c4b539f161ad24cfe5e6",
+      "size_bytes": 22646,
+      "retrieved_at": "2026-05-23T17:58:12.790429+00:00",
+      "params": {
+        "region": "us_national",
+        "geo": "US",
+        "kw_list": [
+          "ski"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "probe": "8_ski_antiphase"
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends_ski\\colorado.csv",
+      "source_url": "https://trends.google.com (pytrends, ski keyword)",
+      "sha256": "350bcd493b45917e32044b3bb352ab5c58ecd8b0ee5572e1643918ae0ae418fa",
+      "size_bytes": 22635,
+      "retrieved_at": "2026-05-23T18:00:09.433272+00:00",
+      "params": {
+        "region": "colorado",
+        "geo": "US-CO",
+        "kw_list": [
+          "ski"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "probe": "8_ski_antiphase"
+      }
+    },
+    {
+      "local_path": "data\\raw\\trends_ski\\utah.csv",
+      "source_url": "https://trends.google.com (pytrends, ski keyword)",
+      "sha256": "ed26a27cbd1a05bb83578a225c4b96d235be99408f56458b45846cc81f905548",
+      "size_bytes": 22610,
+      "retrieved_at": "2026-05-23T18:01:49.573893+00:00",
+      "params": {
+        "region": "utah",
+        "geo": "US-UT",
+        "kw_list": [
+          "ski"
+        ],
+        "method": "per-year_weekly_chunks",
+        "years": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "metadata": {
+        "n_weeks_total": 869,
+        "probe": "8_ski_antiphase"
+      }
+    },
+    {
+      "local_path": "data\\raw\\cdc_weekly_causes\\weekly_2014_2019.json",
+      "source_url": "https://data.cdc.gov/resource/muzy-jte6.json?$limit=50000",
+      "sha256": "60544ddc6ed53045ec97fe40692d80eefbcf694e50ee3323e56a9a3423669435",
+      "size_bytes": 6986855,
+      "retrieved_at": "2026-05-23T19:59:09.537247+00:00",
+      "params": {},
+      "metadata": {
+        "http_status": 200,
+        "n_rows": 10476,
+        "columns_first_100_rows": [
+          "all_cause",
+          "alzheimer_disease_g30",
+          "cerebrovascular_diseases",
+          "chronic_lower_respiratory",
+          "covid_19_u071_multiple_cause_of_death",
+          "covid_19_u071_underlying_cause_of_death",
+          "data_as_of",
+          "diabetes_mellitus_e10_e14",
+          "diseases_of_heart_i00_i09",
+          "influenza_and_pneumonia_j09_j18",
+          "jurisdiction_of_occurrence",
+          "malignant_neoplasms_c00_c97",
+          "mmwrweek",
+          "mmwryear",
+          "natural_cause",
+          "nephritis_nephrotic_syndrome",
+          "other_diseases_of_respiratory",
+          "septicemia_a40_a41",
+          "symptoms_signs_and_abnormal",
+          "week_ending_date"
+        ],
+        "probe": "v1.4_tier2_weekly_state_mortality"
+      }
+    },
+    {
+      "local_path": "data\\raw\\cdc_weekly_causes\\weekly_2020_2023.json",
+      "source_url": "https://data.cdc.gov/resource/3yf8-kanr.json?$limit=50000",
+      "sha256": "92af904d325765ecef78038d22c9db6e6fee7f3712174eb71be85ba59c89883c",
+      "size_bytes": 9194442,
+      "retrieved_at": "2026-05-23T19:59:10.970773+00:00",
+      "params": {},
+      "metadata": {
+        "http_status": 200,
+        "n_rows": 16902,
+        "columns_first_100_rows": [
+          "allcause",
+          "alzheimer_disease_g30",
+          "cerebrovascular_diseases",
+          "chronic_lower_respiratory",
+          "diabetes_mellitus_e10_e14",
+          "diseases_of_heart_i00_i09",
+          "influenza_and_pneumonia_j10",
+          "jurisdiction_of_occurrence",
+          "malignant_neoplasms_c00_c97",
+          "mmwrweek",
+          "mmwryear",
+          "naturalcause",
+          "nephritis_nephrotic_syndrome",
+          "other_diseases_of_respiratory",
+          "septicemia_a40_a41",
+          "symptoms_signs_and_abnormal",
+          "weekendingdate"
+        ],
+        "probe": "v1.4_tier2_weekly_state_mortality"
+      }
+    }
+  ],
+  "schema_version": 1,
+  "created_at": "2026-05-19T17:39:27.532706+00:00"
+}

@@ -1,0 +1,126 @@
+{
+  "gsaf": {
+    "alabama": "INSUFFICIENT_DATA",
+    "au_new_south_wales": {
+      "n": 6,
+      "mean_delta_weeks": 3.3333333333333335,
+      "ci_95": [
+        -2.6666666666666665,
+        9.833333333333334
+      ],
+      "frac_positive": 0.5,
+      "disposition": "PARTIAL"
+    },
+    "au_northern_territory": "INSUFFICIENT_DATA",
+    "au_queensland": {
+      "n": 4,
+      "mean_delta_weeks": 0.0,
+      "ci_95": [
+        -4.75,
+        4.25
+      ],
+      "frac_positive": 0.5,
+      "disposition": "REFUTED"
+    },
+    "au_south_australia": {
+      "n": 1,
+      "mean_delta_weeks": NaN,
+      "ci_95": [
+        NaN,
+        NaN
+      ],
+      "frac_positive": 0.0,
+      "disposition": "REFUTED"
+    },
+    "au_tasmania": "INSUFFICIENT_DATA",
+    "au_victoria": "INSUFFICIENT_DATA",
+    "au_western_australia": {
+      "n": 3,
+      "mean_delta_weeks": 4.333333333333333,
+      "ci_95": [
+        -7.0,
+        19.0
+      ],
+      "frac_positive": 0.6666666666666666,
+      "disposition": "PARTIAL"
+    },
+    "california": {
+      "n": 3,
+      "mean_delta_weeks": -1.3333333333333333,
+      "ci_95": [
+        -8.0,
+        6.0
+      ],
+      "frac_positive": 0.3333333333333333,
+      "disposition": "REFUTED"
+    },
+    "florida": {
+      "n": 7,
+      "mean_delta_weeks": 6.285714285714286,
+      "ci_95": [
+        2.857142857142857,
+        9.428571428571429
+      ],
+      "frac_positive": 0.8571428571428571,
+      "disposition": "SUPPORTED"
+    },
+    "georgia": "INSUFFICIENT_DATA",
+    "louisiana": "INSUFFICIENT_DATA",
+    "massachusetts": "INSUFFICIENT_DATA",
+    "new_jersey": "INSUFFICIENT_DATA",
+    "new_york": {
+      "n": 1,
+      "mean_delta_weeks": NaN,
+      "ci_95": [
+        NaN,
+        NaN
+      ],
+      "frac_positive": 0.0,
+      "disposition": "REFUTED"
+    },
+    "north_carolina": {
+      "n": 1,
+      "mean_delta_weeks": NaN,
+      "ci_95": [
+        NaN,
+        NaN
+      ],
+      "frac_positive": 1.0,
+      "disposition": "PARTIAL"
+    },
+    "nz": {
+      "n": 4,
+      "mean_delta_weeks": -5.75,
+      "ci_95": [
+        -7.5,
+        -4.0
+      ],
+      "frac_positive": 0.0,
+      "disposition": "REFUTED"
+    },
+    "oregon": "INSUFFICIENT_DATA",
+    "south_carolina": {
+      "n": 4,
+      "mean_delta_weeks": 1.0,
+      "ci_95": [
+        -2.5,
+        4.5
+      ],
+      "frac_positive": 0.5,
+      "disposition": "PARTIAL"
+    },
+    "texas": {
+      "n": 1,
+      "mean_delta_weeks": NaN,
+      "ci_95": [
+        NaN,
+        NaN
+      ],
+      "frac_positive": 1.0,
+      "disposition": "PARTIAL"
+    },
+    "za_eastern_cape": "INSUFFICIENT_DATA",
+    "za_kwazulu_natal": "INSUFFICIENT_DATA",
+    "za_western_cape": "INSUFFICIENT_DATA"
+  }
+}

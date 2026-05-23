@@ -1,0 +1,220 @@
+{
+  "schema_version": "v1.6.0",
+  "ran_at": "2026-05-23T16:18:06.816299",
+  "L_peak_month_variance": {
+    "2_drowning_W65_W74": {
+      "n_years": 13,
+      "peak_months": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_peak_month": 6.923076923076923,
+      "sigma_peak_month": 0.2773500981126145,
+      "modal_peak_month": 7,
+      "modal_pct_years": 0.9230769230769231,
+      "meets_locked_threshold_sigma_lt_0.5": true
+    },
+    "3_boating_V90_V94": {
+      "n_years": 13,
+      "peak_months": [
+        5,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        6,
+        7,
+        7,
+        7,
+        7
+      ],
+      "mean_peak_month": 6.769230769230769,
+      "sigma_peak_month": 0.599144689515278,
+      "modal_peak_month": 7,
+      "modal_pct_years": 0.8461538461538461,
+      "meets_locked_threshold_sigma_lt_0.5": false
+    },
+    "5_heatstroke_X30": {
+      "n_years": 13,
+      "peak_months": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        6,
+        7,
+        7,
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "mean_peak_month": 6.846153846153846,
+      "sigma_peak_month": 0.3755338080994054,
+      "modal_peak_month": 7,
+      "modal_pct_years": 0.8461538461538461,
+      "meets_locked_threshold_sigma_lt_0.5": true
+    },
+    "6_sunburn_L55": {
+      "n_years": 3,
+      "peak_months": [
+        8,
+        5,
+        9
+      ],
+      "mean_peak_month": 7.333333333333333,
+      "sigma_peak_month": 2.0816659994661326,
+      "modal_peak_month": 5,
+      "modal_pct_years": 0.3333333333333333,
+      "meets_locked_threshold_sigma_lt_0.5": false
+    },
+    "_disposition": "L_PARTIAL",
+    "_n_meet": 2,
+    "_n_probes": 4
+  },
+  "K1_national_flu_deaths": {
+    "n": 9,
+    "mean": -23.11111111111111,
+    "ci_lo": -25.666666666666668,
+    "ci_hi": -20.333333333333332,
+    "p7_dbar": -25.2,
+    "diff_from_p7": 2.0888888888888886,
+    "gate_disposition": "ANTI_PHASE_PASSED",
+    "concordance_disposition": "SOURCE_CONCORDANT",
+    "per_year": [
+      {
+        "year": 2014,
+        "peak_week_flu": 3,
+        "peak_week_trends": 27,
+        "delta_weeks": -24
+      },
+      {
+        "year": 2015,
+        "peak_week_flu": 1,
+        "peak_week_trends": 28,
+        "delta_weeks": -27
+      },
+      {
+        "year": 2016,
+        "peak_week_flu": 10,
+        "peak_week_trends": 27,
+        "delta_weeks": -17
+      },
+      {
+        "year": 2017,
+        "peak_week_flu": 8,
+        "peak_week_trends": 27,
+        "delta_weeks": -19
+      },
+      {
+        "year": 2018,
+        "peak_week_flu": 3,
+        "peak_week_trends": 27,
+        "delta_weeks": -24
+      },
+      {
+        "year": 2019,
+        "peak_week_flu": 10,
+        "peak_week_trends": 27,
+        "delta_weeks": -17
+      },
+      {
+        "year": 2021,
+        "peak_week_flu": 1,
+        "peak_week_trends": 27,
+        "delta_weeks": -26
+      },
+      {
+        "year": 2022,
+        "peak_week_flu": 1,
+        "peak_week_trends": 27,
+        "delta_weeks": -26
+      },
+      {
+        "year": 2023,
+        "peak_week_flu": 51,
+        "peak_week_trends": 27,
+        "delta_weeks": -28
+      }
+    ]
+  },
+  "K2_florida_flu_deaths": {
+    "n": 9,
+    "mean": -23.333333333333332,
+    "ci_lo": -25.11111111111111,
+    "ci_hi": -21.11111111111111,
+    "note": "descriptive per pre-reg, state-level concordance",
+    "per_year": [
+      {
+        "year": 2014,
+        "peak_week_flu": 6,
+        "peak_week_trends": 29,
+        "delta_weeks": -23
+      },
+      {
+        "year": 2015,
+        "peak_week_flu": 1,
+        "peak_week_trends": 28,
+        "delta_weeks": -27
+      },
+      {
+        "year": 2016,
+        "peak_week_flu": 11,
+        "peak_week_trends": 27,
+        "delta_weeks": -16
+      },
+      {
+        "year": 2017,
+        "peak_week_flu": 6,
+        "peak_week_trends": 27,
+        "delta_weeks": -21
+      },
+      {
+        "year": 2018,
+        "peak_week_flu": 4,
+        "peak_week_trends": 27,
+        "delta_weeks": -23
+      },
+      {
+        "year": 2019,
+        "peak_week_flu": 3,
+        "peak_week_trends": 27,
+        "delta_weeks": -24
+      },
+      {
+        "year": 2021,
+        "peak_week_flu": 1,
+        "peak_week_trends": 27,
+        "delta_weeks": -26
+      },
+      {
+        "year": 2022,
+        "peak_week_flu": 3,
+        "peak_week_trends": 27,
+        "delta_weeks": -24
+      },
+      {
+        "year": 2023,
+        "peak_week_flu": 1,
+        "peak_week_trends": 27,
+        "delta_weeks": -26
+      }
+    ]
+  }
+}

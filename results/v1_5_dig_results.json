@@ -1,0 +1,335 @@
+{
+  "schema_version": "v1.5.0",
+  "ran_at": "2026-05-23T16:12:34.410406",
+  "H_reference_stability": [
+    {
+      "reference": "FL_trends",
+      "n_years_weekly": 15,
+      "n_years_monthly": 16,
+      "mean_peak_week": 27.066666666666666,
+      "sigma_peak_week": 1.1629191512658792,
+      "mean_peak_month": 6.1875,
+      "sigma_peak_month": 0.8341662504161466,
+      "sigma_peak_month_in_weeks": 3.6119398643019145
+    },
+    {
+      "reference": "CA_trends",
+      "n_years_weekly": 15,
+      "n_years_monthly": 16,
+      "mean_peak_week": 27.133333333333333,
+      "sigma_peak_week": 1.0600988273786192,
+      "mean_peak_month": 6.1875,
+      "sigma_peak_month": 0.8341662504161466,
+      "sigma_peak_month_in_weeks": 3.6119398643019145
+    },
+    {
+      "reference": "TX_trends",
+      "n_years_weekly": 15,
+      "n_years_monthly": 16,
+      "mean_peak_week": 26.666666666666668,
+      "sigma_peak_week": 1.5430334996209194,
+      "mean_peak_month": 6.0625,
+      "sigma_peak_month": 0.8539125638299665,
+      "sigma_peak_month_in_weeks": 3.697441401383755
+    },
+    {
+      "reference": "NY_trends",
+      "n_years_weekly": 15,
+      "n_years_monthly": 16,
+      "mean_peak_week": 27.2,
+      "sigma_peak_week": 1.3732131246511903,
+      "mean_peak_month": 6.125,
+      "sigma_peak_month": 0.8850612031567836,
+      "sigma_peak_month_in_weeks": 3.832315009668873
+    },
+    {
+      "reference": "national_pooled",
+      "n_years_weekly": 15,
+      "n_years_monthly": 16,
+      "mean_peak_week": 26.466666666666665,
+      "sigma_peak_week": 0.990430401872025,
+      "mean_peak_month": 6.0625,
+      "sigma_peak_month": 0.8539125638299665,
+      "sigma_peak_month_in_weeks": 3.697441401383755
+    },
+    {
+      "reference": "wikipedia_ice_cream",
+      "n_years_weekly": 9,
+      "n_years_monthly": 9,
+      "mean_peak_week": 24.333333333333332,
+      "sigma_peak_week": 4.898979485566356,
+      "mean_peak_month": 6.222222222222222,
+      "sigma_peak_month": 1.3017082793177757,
+      "sigma_peak_month_in_weeks": 5.636396849445969
+    },
+    {
+      "reference": "national_ski",
+      "n_years_weekly": 15,
+      "n_years_monthly": 16,
+      "mean_peak_week": 33.93333333333333,
+      "sigma_peak_week": 6.723802778898547,
+      "mean_peak_month": 8.875,
+      "sigma_peak_month": 1.8211717839530315,
+      "sigma_peak_month_in_weeks": 7.885673824516626
+    }
+  ],
+  "I_reference_substitution": {
+    "drowning": {
+      "FL": {
+        "n": 13,
+        "mean_delta_weeks": 2.664615384615384,
+        "ci_lo": 0.6661538461538462,
+        "ci_hi": 4.663076923076923,
+        "mean_delta_months": 0.6153846153846154,
+        "median_delta_months": 1.0
+      },
+      "CA": {
+        "n": 13,
+        "mean_delta_weeks": 2.664615384615384,
+        "ci_lo": 0.6661538461538462,
+        "ci_hi": 4.663076923076923,
+        "mean_delta_months": 0.6153846153846154,
+        "median_delta_months": 1.0
+      },
+      "national": {
+        "n": 13,
+        "mean_delta_weeks": 3.3307692307692305,
+        "ci_lo": 1.3323076923076924,
+        "ci_hi": 5.32923076923077,
+        "mean_delta_months": 0.7692307692307693,
+        "median_delta_months": 1.0
+      }
+    },
+    "heatstroke": {
+      "FL": {
+        "n": 13,
+        "mean_delta_weeks": 2.3315384615384613,
+        "ci_lo": 0.0,
+        "ci_hi": 4.663076923076923,
+        "mean_delta_months": 0.5384615384615384,
+        "median_delta_months": 1.0
+      },
+      "CA": {
+        "n": 13,
+        "mean_delta_weeks": 2.3315384615384613,
+        "ci_lo": 0.0,
+        "ci_hi": 4.663076923076923,
+        "mean_delta_months": 0.5384615384615384,
+        "median_delta_months": 1.0
+      },
+      "national": {
+        "n": 13,
+        "mean_delta_weeks": 2.9976923076923074,
+        "ci_lo": 0.6661538461538462,
+        "ci_hi": 5.329230769230768,
+        "mean_delta_months": 0.6923076923076923,
+        "median_delta_months": 1.0
+      }
+    },
+    "boating": {
+      "FL": {
+        "n": 13,
+        "mean_delta_weeks": 1.9984615384615383,
+        "ci_lo": -0.6661538461538462,
+        "ci_hi": 4.329999999999999,
+        "mean_delta_months": 0.46153846153846156,
+        "median_delta_months": 1.0
+      },
+      "CA": {
+        "n": 13,
+        "mean_delta_weeks": 1.9984615384615383,
+        "ci_lo": -0.6661538461538462,
+        "ci_hi": 4.329999999999999,
+        "mean_delta_months": 0.46153846153846156,
+        "median_delta_months": 1.0
+      },
+      "national": {
+        "n": 13,
+        "mean_delta_weeks": 2.664615384615384,
+        "ci_lo": 0.0,
+        "ci_hi": 4.996153846153845,
+        "mean_delta_months": 0.6153846153846154,
+        "median_delta_months": 1.0
+      }
+    },
+    "sunburn": {
+      "FL": {
+        "n": 3,
+        "mean_delta_weeks": 4.33,
+        "ci_lo": -4.33,
+        "ci_hi": 12.99,
+        "mean_delta_months": 1.0,
+        "median_delta_months": 1.0
+      },
+      "CA": {
+        "n": 3,
+        "mean_delta_weeks": 4.33,
+        "ci_lo": -4.33,
+        "ci_hi": 12.99,
+        "mean_delta_months": 1.0,
+        "median_delta_months": 1.0
+      },
+      "national": {
+        "n": 3,
+        "mean_delta_weeks": 4.33,
+        "ci_lo": -4.33,
+        "ci_hi": 12.99,
+        "mean_delta_months": 1.0,
+        "median_delta_months": 1.0
+      }
+    },
+    "_critical_discrimination": {
+      "FL": {
+        "drowning_dbar": 2.664615384615384,
+        "heatstroke_dbar": 2.3315384615384613,
+        "D_drowning_minus_heatstroke": 0.3330769230769226,
+        "I1_positive_supported": false,
+        "I3_neg_ctrl_passed": false,
+        "discrimination_pass": false
+      },
+      "CA": {
+        "drowning_dbar": 2.664615384615384,
+        "heatstroke_dbar": 2.3315384615384613,
+        "D_drowning_minus_heatstroke": 0.3330769230769226,
+        "I1_positive_supported": false,
+        "I3_neg_ctrl_passed": false,
+        "discrimination_pass": false
+      },
+      "national": {
+        "drowning_dbar": 3.3307692307692305,
+        "heatstroke_dbar": 2.9976923076923074,
+        "D_drowning_minus_heatstroke": 0.33307692307692305,
+        "I1_positive_supported": true,
+        "I3_neg_ctrl_passed": false,
+        "discrimination_pass": false
+      }
+    },
+    "_v14_hypothesis_disposition": "V1.4_HYPOTHESIS_REFUTED"
+  },
+  "J_nz_anomaly": {
+    "shark_per_season": [
+      {
+        "season_yr": 2011,
+        "peak_week": 15,
+        "peak_order": 24,
+        "attacks_in_season": 1
+      },
+      {
+        "season_yr": 2012,
+        "peak_week": 10,
+        "peak_order": 19,
+        "attacks_in_season": 1
+      },
+      {
+        "season_yr": 2013,
+        "peak_week": 2,
+        "peak_order": 11,
+        "attacks_in_season": 2
+      },
+      {
+        "season_yr": 2014,
+        "peak_week": 4,
+        "peak_order": 13,
+        "attacks_in_season": 2
+      },
+      {
+        "season_yr": 2019,
+        "peak_week": 49,
+        "peak_order": 5,
+        "attacks_in_season": 2
+      },
+      {
+        "season_yr": 2021,
+        "peak_week": 1,
+        "peak_order": 10,
+        "attacks_in_season": 2
+      },
+      {
+        "season_yr": 2022,
+        "peak_week": 44,
+        "peak_order": 0,
+        "attacks_in_season": 4
+      },
+      {
+        "season_yr": 2024,
+        "peak_week": 44,
+        "peak_order": 0,
+        "attacks_in_season": 2
+      }
+    ],
+    "trends_per_season": [
+      {
+        "season_yr": 2010,
+        "peak_week": 1,
+        "peak_order": 10
+      },
+      {
+        "season_yr": 2011,
+        "peak_week": 49,
+        "peak_order": 5
+      },
+      {
+        "season_yr": 2012,
+        "peak_week": 46,
+        "peak_order": 2
+      },
+      {
+        "season_yr": 2013,
+        "peak_week": 51,
+        "peak_order": 7
+      },
+      {
+        "season_yr": 2014,
+        "peak_week": 50,
+        "peak_order": 6
+      },
+      {
+        "season_yr": 2015,
+        "peak_week": 50,
+        "peak_order": 6
+      },
+      {
+        "season_yr": 2016,
+        "peak_week": 51,
+        "peak_order": 7
+      },
+      {
+        "season_yr": 2017,
+        "peak_week": 51,
+        "peak_order": 7
+      },
+      {
+        "season_yr": 2018,
+        "peak_week": 48,
+        "peak_order": 4
+      },
+      {
+        "season_yr": 2019,
+        "peak_week": 1,
+        "peak_order": 10
+      },
+      {
+        "season_yr": 2021,
+        "peak_week": 4,
+        "peak_order": 13
+      },
+      {
+        "season_yr": 2022,
+        "peak_week": 51,
+        "peak_order": 7
+      },
+      {
+        "season_yr": 2023,
+        "peak_week": 52,
+        "peak_order": 8
+      },
+      {
+        "season_yr": 2024,
+        "peak_week": 52,
+        "peak_order": 8
+      }
+    ],
+    "n_seasons_with_data": 8,
+    "interpretation_note": "Descriptive only per v1.5 \u00a72C \u2014 n=4 too small for inferential ecology vs artifact conclusion"
+  }
+}
