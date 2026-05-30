@@ -192,15 +192,11 @@ The shark / ice cream pair is presented as a calibration case for the method, ch
 - Geographic controls (Alaska, El Paso) are convenience selections based on substrate-ablation reasoning, not exhaustive. The method as proposed is expected to work for other substrate-ablation pairs; this paper does not demonstrate every such pair.
 - The empirical N (≈15 years × regions) is modest. The method's value is in its diagnostic clarity per-region per-year, not in pooled statistical power.
 
-## 10. Publication target
-
-Primary target: *The American Statistician* (methodology-focused, accepts pedagogical methodology contributions). Secondary: *Significance* (RSS/ASA joint magazine, more permissive on tone). Tertiary: *Chance*. Pre-print: arXiv stat.ME concurrent with submission. Pre-registration and full data pipeline released on GitHub at time of pre-print.
-
-## 11. Authorship and acknowledgments
+## 10. Authorship and acknowledgments
 
 Sole author: Nathan Humphrey. If a co-author is added (e.g., a stats-methods early-career collaborator), this section will be updated with v1.x redline noting timing and role.
 
-Acknowledgments to be drafted at submission. Single deadpan line allowed; rest standard.
+Acknowledgments to be drafted later. Single deadpan line allowed; rest standard.
 
 ---
 
@@ -222,7 +218,7 @@ All random seeds are fixed and logged. The full pipeline runs end-to-end from a 
 
 The paper is written in straight methodology-paper register throughout. The pedagogical history of the shark/ice cream example is acknowledged with full seriousness in §1. One mildly self-aware sentence in §1 is permitted ("the pedagogical example has achieved sufficient cultural saturation in statistical pedagogy that we considered the empirical question itself worth pursuing"). One deadpan line in acknowledgments is permitted. No other tonal departures from a standard methodology paper.
 
-The seriousness is the contribution. The peak-phase method is a real diagnostic. The shark/ice cream pair is a real calibration case. The joke is that this is a real paper, and the joke completes when *The American Statistician* publishes it.
+The seriousness is the contribution. The peak-phase method is a real diagnostic. The shark/ice cream pair is a real calibration case.
 
 ---
 
